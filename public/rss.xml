@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Sat, 28 Nov 2026 12:01:21 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:06:19 GMT</lastBuildDate>
+    <item>
+      <title>Diese 8 Tagesgeld-Sünden solltest Du unbedingt vermeiden</title>
+      <link>https://www.finanztip.de/daily/web/diese-8-tagesgeld-suenden-solltest-du-vermeiden/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/diese-8-tagesgeld-suenden-solltest-du-vermeiden/</guid>
+      <pubDate>Sun, 29 Nov 2026 06:06:19 GMT</pubDate>
+    </item>
     <item>
       <title>Mit diesen Leistungen schützt die Wohngebäudeversicherung Dein Haus wirklich</title>
       <link>https://www.finanztip.de/daily/web/mit-diesen-leistungen-schuetzt-die-wohngebaeudeversicherung-dein-haus-wirklich/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/kein-bargeld-mehr-wann-haendler-deine-scheine-ablehnen-duerfen/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/kein-bargeld-mehr-wann-haendler-deine-scheine-ablehnen-duerfen/</guid>
       <pubDate>Sun, 01 Nov 2026 11:05:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>Heizöl kaufen: Zeitdruck kann teuer werden</title>
-      <link>https://www.finanztip.de/daily/web/heizoel-kaufen-zeitdruck-kann-teuer-werden/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/heizoel-kaufen-zeitdruck-kann-teuer-werden/</guid>
-      <pubDate>Sun, 01 Nov 2026 06:05:37 GMT</pubDate>
     </item>
   </channel>
 </rss>
