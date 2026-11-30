@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:06:19 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:00:57 GMT</lastBuildDate>
+    <item>
+      <title>ING startet mit neuer "echter" Kreditkarte – für 23,88 € im Jahr</title>
+      <link>https://www.finanztip.de/daily/web/ing-startet-mit-neuer-echter-kreditkarte-fuer-2388-eur-im-jahr/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/ing-startet-mit-neuer-echter-kreditkarte-fuer-2388-eur-im-jahr/</guid>
+      <pubDate>Mon, 30 Nov 2026 15:00:57 GMT</pubDate>
+    </item>
     <item>
       <title>Diese 8 Tagesgeld-Sünden solltest Du unbedingt vermeiden</title>
       <link>https://www.finanztip.de/daily/web/diese-8-tagesgeld-suenden-solltest-du-vermeiden/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/wann-musst-du-dein-dach-sanieren-auf-diese-warnzeichen-kommt-es-an/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/wann-musst-du-dein-dach-sanieren-auf-diese-warnzeichen-kommt-es-an/</guid>
       <pubDate>Sun, 01 Nov 2026 13:05:38 GMT</pubDate>
-    </item>
-    <item>
-      <title>Kein Bargeld mehr? Wann Händler Deine Scheine ablehnen dürfen</title>
-      <link>https://www.finanztip.de/daily/web/kein-bargeld-mehr-wann-haendler-deine-scheine-ablehnen-duerfen/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/kein-bargeld-mehr-wann-haendler-deine-scheine-ablehnen-duerfen/</guid>
-      <pubDate>Sun, 01 Nov 2026 11:05:40 GMT</pubDate>
     </item>
   </channel>
 </rss>
