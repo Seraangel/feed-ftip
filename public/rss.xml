@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:10:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:30:42 GMT</lastBuildDate>
+    <item>
+      <title>Steuerendspurt 2026 – mit diesen 6 Hebeln kannst Du Steuern sparen</title>
+      <link>https://www.finanztip.de/daily/web/steuerendspurt-2026-mit-diesen-6-hebeln-kannst-du-steuern-sparen/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/steuerendspurt-2026-mit-diesen-6-hebeln-kannst-du-steuern-sparen/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:30:42 GMT</pubDate>
+    </item>
     <item>
       <title>Trade Republic lockt mit 5 % Zinsen: Lohnt sich das?</title>
       <link>https://www.finanztip.de/daily/web/trade-republic-lockt-mit-5-zinsen-lohnt-sich-das-1/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/80-preiserhoehung-trotz-preisgarantie-was-du-gegen-den-stromanbieter-plan-b-net-zero-tun-kannst/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/80-preiserhoehung-trotz-preisgarantie-was-du-gegen-den-stromanbieter-plan-b-net-zero-tun-kannst/</guid>
       <pubDate>Thu, 05 Nov 2026 01:00:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>Auto von Baum erschlagen – wer zahlt den Schaden?</title>
-      <link>https://www.finanztip.de/daily/web/auto-von-baum-erschlagen-wer-zahlt-den-schaden/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/auto-von-baum-erschlagen-wer-zahlt-den-schaden/</guid>
-      <pubDate>Wed, 04 Nov 2026 13:05:44 GMT</pubDate>
     </item>
   </channel>
 </rss>
