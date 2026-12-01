@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:05:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:55:43 GMT</lastBuildDate>
+    <item>
+      <title>Altersgerecht umbauen: Warum Du Dich schon jetzt um die Förderung für 2027 kümmern solltest</title>
+      <link>https://www.finanztip.de/daily/web/altersgerecht-umbauen-warum-du-dich-schon-jetzt-um-die-foerderung-fuer-2027-kuemmern-solltest/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/altersgerecht-umbauen-warum-du-dich-schon-jetzt-um-die-foerderung-fuer-2027-kuemmern-solltest/</guid>
+      <pubDate>Tue, 01 Dec 2026 14:55:43 GMT</pubDate>
+    </item>
     <item>
       <title>Zuzahlungen für Medikamente steigen 2027: Wie Du Dir die Befreiung sicherst</title>
       <link>https://www.finanztip.de/daily/web/zuzahlungen-fuer-medikamente-steigen-2027-wie-du-dir-die-befreiung-sicherst/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/av-depot-fuer-eltern-so-hilft-die-kinderzulage-bei-der-altersvorsorge/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/av-depot-fuer-eltern-so-hilft-die-kinderzulage-bei-der-altersvorsorge/</guid>
       <pubDate>Wed, 04 Nov 2026 06:05:42 GMT</pubDate>
-    </item>
-    <item>
-      <title>Überraschendes Urteil: Wann Du den vollen Flugpreis zurückbekommst</title>
-      <link>https://www.finanztip.de/daily/web/ueberraschendes-urteil-wann-du-den-vollen-flugpreis-zurueckbekommst/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/ueberraschendes-urteil-wann-du-den-vollen-flugpreis-zurueckbekommst/</guid>
-      <pubDate>Wed, 04 Nov 2026 05:05:43 GMT</pubDate>
     </item>
   </channel>
 </rss>
