@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:06:05 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:05:54 GMT</lastBuildDate>
+    <item>
+      <title>Zuzahlungen für Medikamente steigen 2027: Wie Du Dir die Befreiung sicherst</title>
+      <link>https://www.finanztip.de/daily/web/zuzahlungen-fuer-medikamente-steigen-2027-wie-du-dir-die-befreiung-sicherst/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/zuzahlungen-fuer-medikamente-steigen-2027-wie-du-dir-die-befreiung-sicherst/</guid>
+      <pubDate>Tue, 01 Dec 2026 07:05:54 GMT</pubDate>
+    </item>
     <item>
       <title>Heizöl 84,5 Prozent teurer: Was Dein Vermieter nicht abrechnen darf</title>
       <link>https://www.finanztip.de/daily/web/heizoel-845-prozent-teurer-was-dein-vermieter-nicht-abrechnen-darf/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/ueberraschendes-urteil-wann-du-den-vollen-flugpreis-zurueckbekommst/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/ueberraschendes-urteil-wann-du-den-vollen-flugpreis-zurueckbekommst/</guid>
       <pubDate>Wed, 04 Nov 2026 05:05:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>Visa oder Mastercard? Warum Deine Kreditkarte im Ausland nicht immer funktioniert</title>
-      <link>https://www.finanztip.de/daily/web/visa-oder-mastercard-warum-deine-kreditkarte-im-ausland-nicht-immer-funktioniert/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/visa-oder-mastercard-warum-deine-kreditkarte-im-ausland-nicht-immer-funktioniert/</guid>
-      <pubDate>Tue, 03 Nov 2026 16:05:50 GMT</pubDate>
     </item>
   </channel>
 </rss>
