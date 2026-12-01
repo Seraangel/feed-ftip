@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:15:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:10:43 GMT</lastBuildDate>
+    <item>
+      <title>Trade Republic lockt mit 5 % Zinsen: Lohnt sich das?</title>
+      <link>https://www.finanztip.de/daily/web/trade-republic-lockt-mit-5-zinsen-lohnt-sich-das-1/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/trade-republic-lockt-mit-5-zinsen-lohnt-sich-das-1/</guid>
+      <pubDate>Tue, 01 Dec 2026 16:10:43 GMT</pubDate>
+    </item>
     <item>
       <title>150 Euro Selbstbeteiligung: Im Schnitt 15 Prozent weniger Versicherungsbeitrag</title>
       <link>https://www.finanztip.de/daily/web/150-euro-selbstbeteiligung-im-schnitt-15-prozent-weniger-versicherungsbeitrag-1/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/auto-von-baum-erschlagen-wer-zahlt-den-schaden/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/auto-von-baum-erschlagen-wer-zahlt-den-schaden/</guid>
       <pubDate>Wed, 04 Nov 2026 13:05:44 GMT</pubDate>
-    </item>
-    <item>
-      <title>Grüüün hat Deinen Stromvertrag einfach beendet? Wie Du jetzt richtig reagierst</title>
-      <link>https://www.finanztip.de/daily/web/grueueuen-hat-deinen-stromvertrag-einfach-beendet-wie-du-jetzt-richtig-reagierst/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/grueueuen-hat-deinen-stromvertrag-einfach-beendet-wie-du-jetzt-richtig-reagierst/</guid>
-      <pubDate>Wed, 04 Nov 2026 10:10:41 GMT</pubDate>
     </item>
   </channel>
 </rss>
