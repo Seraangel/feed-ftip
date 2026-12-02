@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Wed, 02 Dec 2026 09:55:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:05:40 GMT</lastBuildDate>
+    <item>
+      <title>Trade Republic lockt mit 5 % Zinsen aufs Tagesgeld: Lohnt sich das?</title>
+      <link>https://www.finanztip.de/daily/web/trade-republic-lockt-mit-5-zinsen-aufs-tagesgeld-lohnt-sich-das/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/trade-republic-lockt-mit-5-zinsen-aufs-tagesgeld-lohnt-sich-das/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:05:40 GMT</pubDate>
+    </item>
     <item>
       <title>Black Friday verpasst? Gute Preise gibt’s das ganze Jahr</title>
       <link>https://www.finanztip.de/daily/web/black-friday-verpasst-gute-preise-gibts-das-ganze-jahr/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/welt-indizes-im-minus-ruecksetzer-fuer-msci-acwi-world-co/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/welt-indizes-im-minus-ruecksetzer-fuer-msci-acwi-world-co/</guid>
       <pubDate>Thu, 05 Nov 2026 19:35:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>Rente mit 63: Dieser Brief hilft Dir beim Kassensturz</title>
-      <link>https://www.finanztip.de/daily/rente-mit-63-dieser-brief-hilft-dir-beim-kassensturz/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/rente-mit-63-dieser-brief-hilft-dir-beim-kassensturz/</guid>
-      <pubDate>Thu, 05 Nov 2026 17:05:44 GMT</pubDate>
     </item>
   </channel>
 </rss>
