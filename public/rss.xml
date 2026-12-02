@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:05:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:35:59 GMT</lastBuildDate>
+    <item>
+      <title>„Ich bin kein Roboter“: Wann Du besser abbrechen solltest</title>
+      <link>https://www.finanztip.de/daily/web/ich-bin-kein-roboter-wann-du-besser-abbrechen-solltest/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/ich-bin-kein-roboter-wann-du-besser-abbrechen-solltest/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:35:59 GMT</pubDate>
+    </item>
     <item>
       <title>Trade Republic lockt mit 5 % Zinsen aufs Tagesgeld: Lohnt sich das?</title>
       <link>https://www.finanztip.de/daily/web/trade-republic-lockt-mit-5-zinsen-aufs-tagesgeld-lohnt-sich-das/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/jetzt-noch-riester-fuer-diese-familien-kann-sich-ein-abschluss-lohnen/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/jetzt-noch-riester-fuer-diese-familien-kann-sich-ein-abschluss-lohnen/</guid>
       <pubDate>Fri, 06 Nov 2026 05:05:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>ETF-Absturz: Welt-Indizes MSCI ACWI, MSCI World &amp; Co. im Minus</title>
-      <link>https://www.finanztip.de/daily/welt-indizes-im-minus-ruecksetzer-fuer-msci-acwi-world-co/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/welt-indizes-im-minus-ruecksetzer-fuer-msci-acwi-world-co/</guid>
-      <pubDate>Thu, 05 Nov 2026 19:35:43 GMT</pubDate>
     </item>
   </channel>
 </rss>
