@@ -6,7 +6,19 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:05:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:05:45 GMT</lastBuildDate>
+    <item>
+      <title>Nachhaltige ETFs: Was Bezeichnungen wie ESG oder SRI wirklich aussagen</title>
+      <link>https://www.finanztip.de/daily/web/nachhaltige-etfs-was-bezeichnungen-wie-esg-oder-sri-wirklich-aussagen/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/nachhaltige-etfs-was-bezeichnungen-wie-esg-oder-sri-wirklich-aussagen/</guid>
+      <pubDate>Wed, 02 Dec 2026 07:05:45 GMT</pubDate>
+    </item>
+    <item>
+      <title>Zahlst du zu viel für Dein Internet?</title>
+      <link>https://www.finanztip.de/daily/web/zahlst-du-zu-viel-fuer-dein-internet/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/zahlst-du-zu-viel-fuer-dein-internet/</guid>
+      <pubDate>Wed, 02 Dec 2026 07:05:45 GMT</pubDate>
+    </item>
     <item>
       <title>Neuer iShares-Welt-ETF: 8.000 Aktien für 0,07 % im Jahr – lohnt er sich?</title>
       <link>https://www.finanztip.de/daily/web/neuer-ishares-welt-etf-8000-aktien-fuer-007-im-jahr-lohnt-er-sich/</link>
@@ -594,18 +606,6 @@
       <link>https://www.finanztip.de/daily/web/ab-januar-digital-ausweisen-so-funktioniert-die-neue-d-you-app/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/ab-januar-digital-ausweisen-so-funktioniert-die-neue-d-you-app/</guid>
       <pubDate>Thu, 05 Nov 2026 14:35:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>Falsche Diagnose in der Akte – und plötzlich steht Deine Versicherung auf dem Spiel</title>
-      <link>https://www.finanztip.de/daily/web/falsche-diagnose-in-der-akte-und-ploetzlich-steht-deine-versicherung-auf-dem-spiel/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/falsche-diagnose-in-der-akte-und-ploetzlich-steht-deine-versicherung-auf-dem-spiel/</guid>
-      <pubDate>Thu, 05 Nov 2026 07:05:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>ETFs, Aktien oder Krypto: Was ist im AV-Depot erlaubt?</title>
-      <link>https://www.finanztip.de/daily/web/etfs-aktien-oder-krypto-was-ist-im-av-depot-erlaubt/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/etfs-aktien-oder-krypto-was-ist-im-av-depot-erlaubt/</guid>
-      <pubDate>Thu, 05 Nov 2026 06:05:40 GMT</pubDate>
     </item>
   </channel>
 </rss>
