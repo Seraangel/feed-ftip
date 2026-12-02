@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:30:42 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:05:42 GMT</lastBuildDate>
+    <item>
+      <title>Neuer iShares-Welt-ETF: 8.000 Aktien für 0,07 % im Jahr – lohnt er sich?</title>
+      <link>https://www.finanztip.de/daily/web/neuer-ishares-welt-etf-8000-aktien-fuer-007-im-jahr-lohnt-er-sich/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/neuer-ishares-welt-etf-8000-aktien-fuer-007-im-jahr-lohnt-er-sich/</guid>
+      <pubDate>Wed, 02 Dec 2026 06:05:42 GMT</pubDate>
+    </item>
     <item>
       <title>Steuerendspurt 2026 – mit diesen 6 Hebeln kannst Du Steuern sparen</title>
       <link>https://www.finanztip.de/daily/web/steuerendspurt-2026-mit-diesen-6-hebeln-kannst-du-steuern-sparen/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/etfs-aktien-oder-krypto-was-ist-im-av-depot-erlaubt/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/etfs-aktien-oder-krypto-was-ist-im-av-depot-erlaubt/</guid>
       <pubDate>Thu, 05 Nov 2026 06:05:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>80 % teurer trotz Preisgarantie: So wehrst Du Dich gegen PLAN-B NET ZERO</title>
-      <link>https://www.finanztip.de/daily/web/80-preiserhoehung-trotz-preisgarantie-was-du-gegen-den-stromanbieter-plan-b-net-zero-tun-kannst/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/80-preiserhoehung-trotz-preisgarantie-was-du-gegen-den-stromanbieter-plan-b-net-zero-tun-kannst/</guid>
-      <pubDate>Thu, 05 Nov 2026 01:00:40 GMT</pubDate>
     </item>
   </channel>
 </rss>
