@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:26:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:32:07 GMT</lastBuildDate>
+    <item>
+      <title>Anleger-Legende gestorben: Diese 5 Tipps bleiben</title>
+      <link>https://www.finanztip.de/daily/warren-buffetts-5-tipps-fuer-deine-geldanlage/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/warren-buffetts-5-tipps-fuer-deine-geldanlage/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:32:07 GMT</pubDate>
+    </item>
     <item>
       <title>AV-Depot bei einer Versicherung? Was Du dazu wissen solltest</title>
       <link>https://www.finanztip.de/daily/av-depot-bei-einer-versicherung-was-du-dazu-wissen-solltest/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/av-depot-wer-zahlt-deinen-sparplan-wenn-du-nicht-mehr-arbeiten-kannst/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/av-depot-wer-zahlt-deinen-sparplan-wenn-du-nicht-mehr-arbeiten-kannst/</guid>
       <pubDate>Sat, 07 Nov 2026 06:05:46 GMT</pubDate>
-    </item>
-    <item>
-      <title>Für Unterstützer: Welche Feinheiten im AV-Depot teuer werden können</title>
-      <link>https://www.finanztip.de/daily/fuer-unterstuetzer-welche-feinheiten-im-av-depot-teuer-werden-koennen/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/fuer-unterstuetzer-welche-feinheiten-im-av-depot-teuer-werden-koennen/</guid>
-      <pubDate>Fri, 06 Nov 2026 15:05:43 GMT</pubDate>
     </item>
   </channel>
 </rss>
