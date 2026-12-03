@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:05:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:30:47 GMT</lastBuildDate>
+    <item>
+      <title>Datenleck bei Verivox: was Du jetzt tun kannst</title>
+      <link>https://www.finanztip.de/daily/web/datenleck-bei-verivox-was-du-jetzt-tun-kannst/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/datenleck-bei-verivox-was-du-jetzt-tun-kannst/</guid>
+      <pubDate>Thu, 03 Dec 2026 10:30:47 GMT</pubDate>
+    </item>
     <item>
       <title>Kfz-Versicherung: Auf einmal zahlen spart im Schnitt 9 % Kosten</title>
       <link>https://www.finanztip.de/daily/web/kfz-versicherung-auf-einmal-zahlen-spart-im-schnitt-9-kosten/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/neuer-sanierungsbonus-die-voraussetzungen-fuer-3000-euro-mehr-foerderung/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/neuer-sanierungsbonus-die-voraussetzungen-fuer-3000-euro-mehr-foerderung/</guid>
       <pubDate>Mon, 09 Nov 2026 05:05:16 GMT</pubDate>
-    </item>
-    <item>
-      <title>Wohngebäudeversicherung wird teurer: So sparst Du trotzdem</title>
-      <link>https://www.finanztip.de/daily/web/wohngebaeudeversicherung-wird-teurer/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/wohngebaeudeversicherung-wird-teurer/</guid>
-      <pubDate>Sun, 08 Nov 2026 13:05:12 GMT</pubDate>
     </item>
   </channel>
 </rss>
