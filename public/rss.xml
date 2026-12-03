@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:05:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:05:51 GMT</lastBuildDate>
+    <item>
+      <title>Kfz-Versicherung: Auf einmal zahlen spart im Schnitt 9 % Kosten</title>
+      <link>https://www.finanztip.de/daily/web/kfz-versicherung-auf-einmal-zahlen-spart-im-schnitt-9-kosten/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/kfz-versicherung-auf-einmal-zahlen-spart-im-schnitt-9-kosten/</guid>
+      <pubDate>Thu, 03 Dec 2026 06:05:51 GMT</pubDate>
+    </item>
     <item>
       <title>Wärmepumpenförderung 2027: Bei diesen Geräten soll der Zuschuss sinken</title>
       <link>https://www.finanztip.de/daily/web/waermepumpenfoerderung-2027-bei-diesen-geraeten-soll-der-zuschuss-sinken/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/wohngebaeudeversicherung-wird-teurer/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/wohngebaeudeversicherung-wird-teurer/</guid>
       <pubDate>Sun, 08 Nov 2026 13:05:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>AV-Depot: Wie kommst Du später an Dein Geld?</title>
-      <link>https://www.finanztip.de/daily/web/av-depot-wie-kommst-du-spaeter-an-dein-geld/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/av-depot-wie-kommst-du-spaeter-an-dein-geld/</guid>
-      <pubDate>Sun, 08 Nov 2026 06:05:14 GMT</pubDate>
     </item>
   </channel>
 </rss>
