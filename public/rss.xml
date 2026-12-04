@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:05:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:05:49 GMT</lastBuildDate>
+    <item>
+      <title>Wann Eltern für vermögende Kinder keinen Unterhalt zahlen müssen</title>
+      <link>https://www.finanztip.de/daily/web/wann-eltern-fuer-vermoegende-kinder-keinen-unterhalt-zahlen-muessen/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/wann-eltern-fuer-vermoegende-kinder-keinen-unterhalt-zahlen-muessen/</guid>
+      <pubDate>Fri, 04 Dec 2026 07:05:49 GMT</pubDate>
+    </item>
     <item>
       <title>Mieten oder Kaufen: Wie Du mit Miete sogar mehr Vermögen aufbauen kannst</title>
       <link>https://www.finanztip.de/daily/web/mieten-oder-kaufen-wie-du-mit-miete-sogar-mehr-vermoegen-aufbauen-kannst/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/top-performer-der-letzten-12-monate-die-5-erfolgreichsten-etfs/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/top-performer-der-letzten-12-monate-die-5-erfolgreichsten-etfs/</guid>
       <pubDate>Tue, 10 Nov 2026 14:20:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>80 % mehr für Strom? PLAN-B NET ZERO nimmt Preiserhöhungen zurück</title>
-      <link>https://www.finanztip.de/daily/web/80-mehr-fuer-strom-diese-kunden-wehrten-sich-erfolgreich/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/80-mehr-fuer-strom-diese-kunden-wehrten-sich-erfolgreich/</guid>
-      <pubDate>Tue, 10 Nov 2026 10:50:20 GMT</pubDate>
     </item>
   </channel>
 </rss>
