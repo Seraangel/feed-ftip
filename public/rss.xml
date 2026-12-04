@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:35:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:55:51 GMT</lastBuildDate>
+    <item>
+      <title>Für Unterstützer: Mehr rausholen aus der Rente vor dem Ruhestand</title>
+      <link>https://www.finanztip.de/daily/fuer-unterstuetzer-mehr-rausholen-aus-der-rente-vor-dem-ruhestand/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/fuer-unterstuetzer-mehr-rausholen-aus-der-rente-vor-dem-ruhestand/</guid>
+      <pubDate>Fri, 04 Dec 2026 07:55:51 GMT</pubDate>
+    </item>
     <item>
       <title>iShares-Welt-ETF: 8.000 Aktien für 0,07% - aber günstig allein reicht nicht</title>
       <link>https://www.finanztip.de/daily/web/ishares-welt-etf-8000-aktien-fuer-007-aber-guenstig-allein-reicht-nicht/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/kostenlos-investieren-was-fuer-trading-212-spricht-was-dagegen/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/kostenlos-investieren-was-fuer-trading-212-spricht-was-dagegen/</guid>
       <pubDate>Wed, 11 Nov 2026 06:05:59 GMT</pubDate>
-    </item>
-    <item>
-      <title>ING-Black-Deal mit 3,75 % aufs Tagesgeld - Lohnt es sich?</title>
-      <link>https://www.finanztip.de/daily/web/ing-black-deal-so-viel-bringen-375-prozent-aufs-tagesgeld/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/ing-black-deal-so-viel-bringen-375-prozent-aufs-tagesgeld/</guid>
-      <pubDate>Wed, 11 Nov 2026 05:10:58 GMT</pubDate>
     </item>
   </channel>
 </rss>
