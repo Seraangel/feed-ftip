@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:25:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:35:56 GMT</lastBuildDate>
+    <item>
+      <title>iShares-Welt-ETF: 8.000 Aktien für 0,07% - aber günstig allein reicht nicht</title>
+      <link>https://www.finanztip.de/daily/web/ishares-welt-etf-8000-aktien-fuer-007-aber-guenstig-allein-reicht-nicht/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/ishares-welt-etf-8000-aktien-fuer-007-aber-guenstig-allein-reicht-nicht/</guid>
+      <pubDate>Fri, 04 Dec 2026 07:35:56 GMT</pubDate>
+    </item>
     <item>
       <title>Trade Republic lockt: 5 % Zinsen aufs Tagesgeld - Lohnt sich das?</title>
       <link>https://www.finanztip.de/daily/web/trade-republic-lockt-5-zinsen-aufs-tagesgeld-lohnt-sich-das/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/ing-black-deal-so-viel-bringen-375-prozent-aufs-tagesgeld/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/ing-black-deal-so-viel-bringen-375-prozent-aufs-tagesgeld/</guid>
       <pubDate>Wed, 11 Nov 2026 05:10:58 GMT</pubDate>
-    </item>
-    <item>
-      <title>Weniger Auto gefahren? Prüf die Kilometer in Deinem Kfz-Versicherungsvertrag</title>
-      <link>https://www.finanztip.de/daily/web/weniger-auto-gefahren-pruef-die-kilometer-in-deinem-kfz-versicherungsvertrag/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/weniger-auto-gefahren-pruef-die-kilometer-in-deinem-kfz-versicherungsvertrag/</guid>
-      <pubDate>Tue, 10 Nov 2026 15:05:27 GMT</pubDate>
     </item>
   </channel>
 </rss>
