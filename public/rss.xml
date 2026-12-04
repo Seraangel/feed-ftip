@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:15:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:35:52 GMT</lastBuildDate>
+    <item>
+      <title>Was wir Dir bei der Wahl Deines Altersvorsorgedepots empfehlen</title>
+      <link>https://www.finanztip.de/daily/web/worauf-es-bei-der-auswahl-deines-altersvorsorgedepots-ankommt/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/worauf-es-bei-der-auswahl-deines-altersvorsorgedepots-ankommt/</guid>
+      <pubDate>Fri, 04 Dec 2026 14:35:52 GMT</pubDate>
+    </item>
     <item>
       <title>Solltest Du Dich 2027 privat krankenversichern?</title>
       <link>https://www.finanztip.de/daily/solltest-du-dich-2027-privat-krankenversichern/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/simsalasim-was-der-10-euro-tarif-wirklich-bietet/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/simsalasim-was-der-10-euro-tarif-wirklich-bietet/</guid>
       <pubDate>Wed, 11 Nov 2026 15:35:59 GMT</pubDate>
-    </item>
-    <item>
-      <title>WG-Mietvertrag: So bleibt Ihr beim Auszug flexibel</title>
-      <link>https://www.finanztip.de/daily/web/wg-mietvertrag-so-bleibt-ihr-beim-auszug-flexibel/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/wg-mietvertrag-so-bleibt-ihr-beim-auszug-flexibel/</guid>
-      <pubDate>Wed, 11 Nov 2026 14:46:03 GMT</pubDate>
     </item>
   </channel>
 </rss>
