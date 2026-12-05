@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:35:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:35:54 GMT</lastBuildDate>
+    <item>
+      <title>150 Euro Selbstbeteiligung: Im Schnitt 15 Prozent weniger Versicherungsbeitrag</title>
+      <link>https://www.finanztip.de/daily/web/150-euro-selbstbeteiligung-im-schnitt-15-prozent-weniger-versicherungsbeitrag/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/150-euro-selbstbeteiligung-im-schnitt-15-prozent-weniger-versicherungsbeitrag/</guid>
+      <pubDate>Sat, 05 Dec 2026 12:35:54 GMT</pubDate>
+    </item>
     <item>
       <title>Was wir Dir bei der Wahl Deines Altersvorsorgedepots empfehlen</title>
       <link>https://www.finanztip.de/daily/web/worauf-es-bei-der-auswahl-deines-altersvorsorgedepots-ankommt/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/crash-zum-start-was-das-fuer-dein-altersvorsorgedepot-bedeutet/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/crash-zum-start-was-das-fuer-dein-altersvorsorgedepot-bedeutet/</guid>
       <pubDate>Wed, 11 Nov 2026 17:15:59 GMT</pubDate>
-    </item>
-    <item>
-      <title>Simsalasim nennt Details zum 10-Euro-Tarif – Starttermin noch immer offen</title>
-      <link>https://www.finanztip.de/daily/web/simsalasim-was-der-10-euro-tarif-wirklich-bietet/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/simsalasim-was-der-10-euro-tarif-wirklich-bietet/</guid>
-      <pubDate>Wed, 11 Nov 2026 15:35:59 GMT</pubDate>
     </item>
   </channel>
 </rss>
