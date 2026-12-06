@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Sun, 06 Dec 2026 05:05:56 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:11:04 GMT</lastBuildDate>
+    <item>
+      <title>Pelletheizung ab 20 Jahren: Beim Wechsel ist mehr Förderung möglich</title>
+      <link>https://www.finanztip.de/daily/web/pelletheizung-ueber-20-jahre-alt-warum-sich-ein-wechsel-jetzt-lohnen-koennte/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/pelletheizung-ueber-20-jahre-alt-warum-sich-ein-wechsel-jetzt-lohnen-koennte/</guid>
+      <pubDate>Sun, 06 Dec 2026 06:11:04 GMT</pubDate>
+    </item>
     <item>
       <title>Bringen kleine Unternehmen mehr Rendite? Die Small-Cap-These im Check</title>
       <link>https://www.finanztip.de/daily/web/small-caps-these-bringen-kleine-unternehmen-mehr-rendite/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/sachgrundlose-befristung-soll-ausgeweitet-werden-das-sind-die-nachteile/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/sachgrundlose-befristung-soll-ausgeweitet-werden-das-sind-die-nachteile/</guid>
       <pubDate>Thu, 12 Nov 2026 10:35:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>Riester: Ab 2027 sind höhere Monatszahlungen möglich – mit einem Haken</title>
-      <link>https://www.finanztip.de/daily/web/riester-rentenphase-startet-bald-warum-sich-warten-jetzt-lohnen-kann/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/riester-rentenphase-startet-bald-warum-sich-warten-jetzt-lohnen-kann/</guid>
-      <pubDate>Thu, 12 Nov 2026 06:05:28 GMT</pubDate>
     </item>
   </channel>
 </rss>
