@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:35:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:05:56 GMT</lastBuildDate>
+    <item>
+      <title>Bringen kleine Unternehmen mehr Rendite? Die Small-Cap-These im Check</title>
+      <link>https://www.finanztip.de/daily/web/small-caps-these-bringen-kleine-unternehmen-mehr-rendite/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/small-caps-these-bringen-kleine-unternehmen-mehr-rendite/</guid>
+      <pubDate>Sun, 06 Dec 2026 05:05:56 GMT</pubDate>
+    </item>
     <item>
       <title>150 Euro Selbstbeteiligung: Im Schnitt 15 Prozent weniger Versicherungsbeitrag</title>
       <link>https://www.finanztip.de/daily/web/150-euro-selbstbeteiligung-im-schnitt-15-prozent-weniger-versicherungsbeitrag/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/riester-rentenphase-startet-bald-warum-sich-warten-jetzt-lohnen-kann/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/riester-rentenphase-startet-bald-warum-sich-warten-jetzt-lohnen-kann/</guid>
       <pubDate>Thu, 12 Nov 2026 06:05:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>Crash zum Start? Was das für Dein Altersvorsorgedepot bedeutet</title>
-      <link>https://www.finanztip.de/daily/crash-zum-start-was-das-fuer-dein-altersvorsorgedepot-bedeutet/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/crash-zum-start-was-das-fuer-dein-altersvorsorgedepot-bedeutet/</guid>
-      <pubDate>Wed, 11 Nov 2026 17:15:59 GMT</pubDate>
     </item>
   </channel>
 </rss>
