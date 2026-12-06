@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Sun, 06 Dec 2026 06:11:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:10:32 GMT</lastBuildDate>
+    <item>
+      <title>Heizkostenabrechnung: Heizung aus, trotzdem zahlen?</title>
+      <link>https://www.finanztip.de/daily/web/heizkostenabrechnung-heizung-aus-trotzdem-zahlen/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/heizkostenabrechnung-heizung-aus-trotzdem-zahlen/</guid>
+      <pubDate>Sun, 06 Dec 2026 21:10:32 GMT</pubDate>
+    </item>
     <item>
       <title>Pelletheizung ab 20 Jahren: Beim Wechsel ist mehr Förderung möglich</title>
       <link>https://www.finanztip.de/daily/web/pelletheizung-ueber-20-jahre-alt-warum-sich-ein-wechsel-jetzt-lohnen-koennte/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/trickst-dein-kopf-dich-aus-5-geld-fallen-im-test/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/trickst-dein-kopf-dich-aus-5-geld-fallen-im-test/</guid>
       <pubDate>Thu, 12 Nov 2026 11:45:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>Bundesregierung will Befristungen erleichtern: Beschäftigten droht längere Unsicherheit</title>
-      <link>https://www.finanztip.de/daily/web/sachgrundlose-befristung-soll-ausgeweitet-werden-das-sind-die-nachteile/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/sachgrundlose-befristung-soll-ausgeweitet-werden-das-sind-die-nachteile/</guid>
-      <pubDate>Thu, 12 Nov 2026 10:35:26 GMT</pubDate>
     </item>
   </channel>
 </rss>
