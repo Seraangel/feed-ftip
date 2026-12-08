@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Sun, 06 Dec 2026 21:10:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:06:13 GMT</lastBuildDate>
+    <item>
+      <title>Krankenkasse 2027: Wer jetzt die Krankenkasse wechseln sollte</title>
+      <link>https://www.finanztip.de/daily/web/krankenkasse-2027-wer-jetzt-die-krankenkasse-wechseln-sollte/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/krankenkasse-2027-wer-jetzt-die-krankenkasse-wechseln-sollte/</guid>
+      <pubDate>Tue, 08 Dec 2026 11:06:13 GMT</pubDate>
+    </item>
     <item>
       <title>Heizkostenabrechnung: Heizung aus, trotzdem zahlen?</title>
       <link>https://www.finanztip.de/daily/web/heizkostenabrechnung-heizung-aus-trotzdem-zahlen/</link>
@@ -599,12 +605,6 @@
       <title>Nvidia-Aktie fällt: Was bedeutet das für Deinen Welt-ETF?</title>
       <link>https://www.finanztip.de/daily/nvidia-aktie-faellt-was-bedeutet-das-fuer-deinen-welt-etf/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/nvidia-aktie-faellt-was-bedeutet-das-fuer-deinen-welt-etf/</guid>
-      <pubDate>Thu, 12 Nov 2026 11:45:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>Trickst Dein Kopf Dich aus? 5 Geld-Fallen im Test</title>
-      <link>https://www.finanztip.de/daily/trickst-dein-kopf-dich-aus-5-geld-fallen-im-test/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/trickst-dein-kopf-dich-aus-5-geld-fallen-im-test/</guid>
       <pubDate>Thu, 12 Nov 2026 11:45:29 GMT</pubDate>
     </item>
   </channel>
