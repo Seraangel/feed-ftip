@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:06:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:46:01 GMT</lastBuildDate>
+    <item>
+      <title>Aktienverluste: Dieses Hammer-Urteil bringt Dir Steuern zurück</title>
+      <link>https://www.finanztip.de/daily/aktienverluste-dieses-hammer-urteil-bringt-dir-steuern-zurueck/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/aktienverluste-dieses-hammer-urteil-bringt-dir-steuern-zurueck/</guid>
+      <pubDate>Tue, 08 Dec 2026 16:46:01 GMT</pubDate>
+    </item>
     <item>
       <title>Neues Girokonto: Wann Du Dispo und Kreditkarte extra beantragen musst</title>
       <link>https://www.finanztip.de/daily/web/neues-girokonto-wann-du-dispo-und-kreditkarte-extra-beantragen-musst/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/riester-im-minus-solltest-du-trotzdem-ins-altersvorsorgedepot-wechseln/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/riester-im-minus-solltest-du-trotzdem-ins-altersvorsorgedepot-wechseln/</guid>
       <pubDate>Fri, 13 Nov 2026 06:05:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tagesgeld-Zinsen im aktuellen Check: Advanzia weiter an der Spitze</title>
-      <link>https://www.finanztip.de/daily/web/tagesgeld-zinsen-bis-zu-41-mit-aktionszins-sichern/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/tagesgeld-zinsen-bis-zu-41-mit-aktionszins-sichern/</guid>
-      <pubDate>Fri, 13 Nov 2026 05:05:37 GMT</pubDate>
     </item>
   </channel>
 </rss>
