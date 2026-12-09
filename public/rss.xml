@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:46:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:06:00 GMT</lastBuildDate>
+    <item>
+      <title>Gold als sicherer Hafen? Was der Preisrückgang zeigt</title>
+      <link>https://www.finanztip.de/daily/web/gold-als-sicherer-hafen-was-der-preisrueckgang-zeigt/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/gold-als-sicherer-hafen-was-der-preisrueckgang-zeigt/</guid>
+      <pubDate>Wed, 09 Dec 2026 06:06:00 GMT</pubDate>
+    </item>
     <item>
       <title>Aktienverluste: Dieses Hammer-Urteil bringt Dir Steuern zurück</title>
       <link>https://www.finanztip.de/daily/aktienverluste-dieses-hammer-urteil-bringt-dir-steuern-zurueck/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/neuer-depot-test-von-finanztip-die-5-wichtigsten-fakten/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/neuer-depot-test-von-finanztip-die-5-wichtigsten-fakten/</guid>
       <pubDate>Fri, 13 Nov 2026 08:05:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>Riester im Minus: Solltest Du trotzdem ins Altersvorsorgedepot wechseln?</title>
-      <link>https://www.finanztip.de/daily/web/riester-im-minus-solltest-du-trotzdem-ins-altersvorsorgedepot-wechseln/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/riester-im-minus-solltest-du-trotzdem-ins-altersvorsorgedepot-wechseln/</guid>
-      <pubDate>Fri, 13 Nov 2026 06:05:29 GMT</pubDate>
     </item>
   </channel>
 </rss>
