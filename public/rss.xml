@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Wed, 09 Dec 2026 10:16:06 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:05:58 GMT</lastBuildDate>
+    <item>
+      <title>Deutschlandticket: Läuft Dein Abo im Januar weiter?</title>
+      <link>https://www.finanztip.de/daily/default-6ae16f0763bcdd5dc36484ef67fdce8e/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/default-6ae16f0763bcdd5dc36484ef67fdce8e/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:05:58 GMT</pubDate>
+    </item>
     <item>
       <title>PV-Anlage ab 2027: Was sich für Dich ändern soll</title>
       <link>https://www.finanztip.de/daily/pv-anlage-ab-2027-was-sich-fuer-dich-aendern-soll/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/fuer-unterstuetzer-wenn-pflege-thema-wird-orga-antrag-bezahlen/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/fuer-unterstuetzer-wenn-pflege-thema-wird-orga-antrag-bezahlen/</guid>
       <pubDate>Fri, 13 Nov 2026 17:05:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>Lohnt sich gerade ... ein neuer Stromvertrag?</title>
-      <link>https://www.finanztip.de/daily/lohnt-sich-gerade-ein-neuer-stromvertrag/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/lohnt-sich-gerade-ein-neuer-stromvertrag/</guid>
-      <pubDate>Fri, 13 Nov 2026 15:35:30 GMT</pubDate>
     </item>
   </channel>
 </rss>
