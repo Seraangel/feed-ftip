@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:06:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:16:06 GMT</lastBuildDate>
+    <item>
+      <title>PV-Anlage ab 2027: Was sich für Dich ändern soll</title>
+      <link>https://www.finanztip.de/daily/pv-anlage-ab-2027-was-sich-fuer-dich-aendern-soll/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/pv-anlage-ab-2027-was-sich-fuer-dich-aendern-soll/</guid>
+      <pubDate>Wed, 09 Dec 2026 10:16:06 GMT</pubDate>
+    </item>
     <item>
       <title>Gold als sicherer Hafen? Was der Preisrückgang zeigt</title>
       <link>https://www.finanztip.de/daily/web/gold-als-sicherer-hafen-was-der-preisrueckgang-zeigt/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/lohnt-sich-gerade-ein-neuer-stromvertrag/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/lohnt-sich-gerade-ein-neuer-stromvertrag/</guid>
       <pubDate>Fri, 13 Nov 2026 15:35:30 GMT</pubDate>
-    </item>
-    <item>
-      <title>Neuer Depot-Test von Finanztip: Die 5 wichtigsten Fakten</title>
-      <link>https://www.finanztip.de/daily/neuer-depot-test-von-finanztip-die-5-wichtigsten-fakten/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/neuer-depot-test-von-finanztip-die-5-wichtigsten-fakten/</guid>
-      <pubDate>Fri, 13 Nov 2026 08:05:26 GMT</pubDate>
     </item>
   </channel>
 </rss>
