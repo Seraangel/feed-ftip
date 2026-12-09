@@ -6,7 +6,19 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:26:03 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:11:06 GMT</lastBuildDate>
+    <item>
+      <title>Belohnung der Woche: Streaming-Abos ausmisten</title>
+      <link>https://www.finanztip.de/daily/web/belohnung-der-woche-streaming-abos-ausmisten/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/belohnung-der-woche-streaming-abos-ausmisten/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:11:06 GMT</pubDate>
+    </item>
+    <item>
+      <title>Das passiert bei Finanztip inkl. Verlosung</title>
+      <link>https://www.finanztip.de/daily/web/das-passiert-bei-finanztip-inkl-verlosung/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/das-passiert-bei-finanztip-inkl-verlosung/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:11:06 GMT</pubDate>
+    </item>
     <item>
       <title>Deutschlandticket: Läuft Dein Abo im Januar weiter?</title>
       <link>https://www.finanztip.de/daily/deutschlandticket-laeuft-dein-abo-im-januar-weiter/</link>
@@ -594,18 +606,6 @@
       <link>https://www.finanztip.de/daily/web/dividenden-ausgeben-was-gilt-im-av-depot/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/dividenden-ausgeben-was-gilt-im-av-depot/</guid>
       <pubDate>Sun, 15 Nov 2026 05:06:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>BU für Beamte: Ohne passende DU-Klausel kann die Zahlung ausbleiben</title>
-      <link>https://www.finanztip.de/daily/web/dienstunfaehig-und-die-bu-zahlt-trotzdem-nicht/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/dienstunfaehig-und-die-bu-zahlt-trotzdem-nicht/</guid>
-      <pubDate>Sat, 14 Nov 2026 11:05:25 GMT</pubDate>
-    </item>
-    <item>
-      <title>Lichtblick: Warum Finanztip einen Top-Tarif nicht mehr empfiehlt</title>
-      <link>https://www.finanztip.de/daily/web/lichtblick-warum-finanztip-einen-top-tarif-nicht-mehr-empfiehlt/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/lichtblick-warum-finanztip-einen-top-tarif-nicht-mehr-empfiehlt/</guid>
-      <pubDate>Sat, 14 Nov 2026 05:05:25 GMT</pubDate>
     </item>
   </channel>
 </rss>
