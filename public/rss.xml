@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:16:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:26:05 GMT</lastBuildDate>
+    <item>
+      <title>Diese 8 Tagesgeld-Sünden solltest Du unbedingt vermeiden</title>
+      <link>https://www.finanztip.de/daily/diese-8-tagesgeld-suenden-solltest-du-unbedingt-vermeiden/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/diese-8-tagesgeld-suenden-solltest-du-unbedingt-vermeiden/</guid>
+      <pubDate>Thu, 10 Dec 2026 15:26:05 GMT</pubDate>
+    </item>
     <item>
       <title>AV-Depot im Todesfall: Was Deine Erben vom Guthaben behalten</title>
       <link>https://www.finanztip.de/daily/web/av-depot-im-todesfall-was-deine-erben-vom-guthaben-behalten/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/so-lange-brauchst-du-bis-du-250000-eur-hast/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/so-lange-brauchst-du-bis-du-250000-eur-hast/</guid>
       <pubDate>Tue, 17 Nov 2026 06:06:24 GMT</pubDate>
-    </item>
-    <item>
-      <title>Bis Ende November – ING-Black-Deal mit 3,75 % aufs Tagesgeld</title>
-      <link>https://www.finanztip.de/daily/web/bis-ende-november-ing-black-deal-mit-375-aufs-tagesgeld/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/bis-ende-november-ing-black-deal-mit-375-aufs-tagesgeld/</guid>
-      <pubDate>Tue, 17 Nov 2026 05:01:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
