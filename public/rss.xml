@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:06:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:01:18 GMT</lastBuildDate>
+    <item>
+      <title>Zinsen steigen weiter: Jetzt neuer EZB-Turbo?</title>
+      <link>https://www.finanztip.de/daily/zinsen-steigen-weiter-jetzt-neuer-ezb-turbo/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/zinsen-steigen-weiter-jetzt-neuer-ezb-turbo/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:01:18 GMT</pubDate>
+    </item>
     <item>
       <title>Lohnt sich gerade ... das AV-Depot auch über 60?</title>
       <link>https://www.finanztip.de/daily/lohnt-sich-gerade-das-av-depot-auch-ueber-60/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/gratis-orders-und-mehr-zinsen-nordnet-lockt-zum-deutschlandstart/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/gratis-orders-und-mehr-zinsen-nordnet-lockt-zum-deutschlandstart/</guid>
       <pubDate>Wed, 18 Nov 2026 05:36:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>84,5 % teurer: Hier schlägt die Inflation besonders zu</title>
-      <link>https://www.finanztip.de/daily/web/845-teurer-hier-schlaegt-die-inflation-besonders-stark-zu/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/845-teurer-hier-schlaegt-die-inflation-besonders-stark-zu/</guid>
-      <pubDate>Wed, 18 Nov 2026 05:11:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
