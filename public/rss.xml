@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Thu, 10 Dec 2026 07:06:12 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:46:07 GMT</lastBuildDate>
+    <item>
+      <title>Altersvorsorgedepot vererben: Was bleibt Deiner Familie wirklich?</title>
+      <link>https://www.finanztip.de/daily/altersvorsorgedepot-vererben-was-bleibt-deiner-familie-wirklich/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/altersvorsorgedepot-vererben-was-bleibt-deiner-familie-wirklich/</guid>
+      <pubDate>Thu, 10 Dec 2026 08:46:07 GMT</pubDate>
+    </item>
     <item>
       <title>Fernwärmepreise gestiegen: Warum sich ein Blick auf Deine Abrechnung lohnt</title>
       <link>https://www.finanztip.de/daily/web/fernwaermepreise-gestiegen-warum-sich-ein-blick-auf-deine-abrechnung-lohnt/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/av-depot-so-viel-bringt-dir-der-riester-uebertrag/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/av-depot-so-viel-bringt-dir-der-riester-uebertrag/</guid>
       <pubDate>Mon, 16 Nov 2026 15:45:52 GMT</pubDate>
-    </item>
-    <item>
-      <title>Krebs überlebt, aber weiter diskriminiert?</title>
-      <link>https://www.finanztip.de/daily/krebs-ueberlebt-aber-weiter-diskriminiert/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/krebs-ueberlebt-aber-weiter-diskriminiert/</guid>
-      <pubDate>Mon, 16 Nov 2026 08:25:56 GMT</pubDate>
     </item>
   </channel>
 </rss>
