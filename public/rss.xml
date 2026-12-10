@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:46:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:06:12 GMT</lastBuildDate>
+    <item>
+      <title>Fernwärmepreise gestiegen: Warum sich ein Blick auf Deine Abrechnung lohnt</title>
+      <link>https://www.finanztip.de/daily/web/fernwaermepreise-gestiegen-warum-sich-ein-blick-auf-deine-abrechnung-lohnt/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/fernwaermepreise-gestiegen-warum-sich-ein-blick-auf-deine-abrechnung-lohnt/</guid>
+      <pubDate>Thu, 10 Dec 2026 07:06:12 GMT</pubDate>
+    </item>
     <item>
       <title>12-Uhr-Regel vor dem Aus</title>
       <link>https://www.finanztip.de/daily/12-uhr-regel-vor-dem-aus/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/krebs-ueberlebt-aber-weiter-diskriminiert/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/krebs-ueberlebt-aber-weiter-diskriminiert/</guid>
       <pubDate>Mon, 16 Nov 2026 08:25:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>Wero oder PayPal: Was beim Geldsenden &amp; Onlinekauf für Dich besser passt</title>
-      <link>https://www.finanztip.de/daily/web/wero-vs-paypal-was-ist-fuer-dich-besser/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/wero-vs-paypal-was-ist-fuer-dich-besser/</guid>
-      <pubDate>Sun, 15 Nov 2026 17:06:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
