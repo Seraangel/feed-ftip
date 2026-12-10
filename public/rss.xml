@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Thu, 10 Dec 2026 08:46:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:46:00 GMT</lastBuildDate>
+    <item>
+      <title>So kommen Deine Pakete und Briefe pünktlich</title>
+      <link>https://www.finanztip.de/daily/web/so-kommen-deine-pakete-und-briefe-puenktlich/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/so-kommen-deine-pakete-und-briefe-puenktlich/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:46:00 GMT</pubDate>
+    </item>
     <item>
       <title>Altersvorsorgedepot vererben: Was bleibt Deiner Familie wirklich?</title>
       <link>https://www.finanztip.de/daily/altersvorsorgedepot-vererben-was-bleibt-deiner-familie-wirklich/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/waermepumpen-foerderung-zuschuesse-sind-2027-in-gefahr/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/waermepumpen-foerderung-zuschuesse-sind-2027-in-gefahr/</guid>
       <pubDate>Mon, 16 Nov 2026 16:25:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>AV-Depot: So viel bringt Dir der Riester-Übertrag</title>
-      <link>https://www.finanztip.de/daily/av-depot-so-viel-bringt-dir-der-riester-uebertrag/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/av-depot-so-viel-bringt-dir-der-riester-uebertrag/</guid>
-      <pubDate>Mon, 16 Nov 2026 15:45:52 GMT</pubDate>
     </item>
   </channel>
 </rss>
