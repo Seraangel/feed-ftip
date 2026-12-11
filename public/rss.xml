@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 11 Dec 2026 15:56:01 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:05:46 GMT</lastBuildDate>
+    <item>
+      <title>Fressen die Steuern Deinen Vorteil auf?</title>
+      <link>https://www.finanztip.de/daily/fressen-die-steuern-deinen-vorteil-auf/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/fressen-die-steuern-deinen-vorteil-auf/</guid>
+      <pubDate>Fri, 11 Dec 2026 17:05:46 GMT</pubDate>
+    </item>
     <item>
       <title>Jahresrückblick: Die 5 günstigsten ETFs 2026</title>
       <link>https://www.finanztip.de/daily/jahresrueckblick-die-5-guenstigsten-etfs-2026/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/dazn-urteil-so-forderst-du-zu-viel-gezahltes-geld-zurueck/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/dazn-urteil-so-forderst-du-zu-viel-gezahltes-geld-zurueck/</guid>
       <pubDate>Wed, 18 Nov 2026 14:20:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>Was die Bundesregierung beschlossen hat: Kinderzuschlag wird nicht gekürzt</title>
-      <link>https://www.finanztip.de/daily/web/was-die-bundesregierung-beschlossen-hat-kinderzuschlag-wird-nicht-gekuerzt/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/was-die-bundesregierung-beschlossen-hat-kinderzuschlag-wird-nicht-gekuerzt/</guid>
-      <pubDate>Wed, 18 Nov 2026 14:05:36 GMT</pubDate>
     </item>
   </channel>
 </rss>
