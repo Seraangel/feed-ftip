@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:05:57 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:05:58 GMT</lastBuildDate>
+    <item>
+      <title>D-You: Was die digitale Brieftasche über Dich verrät</title>
+      <link>https://www.finanztip.de/daily/web/d-you-was-die-digitale-brieftasche-ueber-dich-verraet/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/d-you-was-die-digitale-brieftasche-ueber-dich-verraet/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:05:58 GMT</pubDate>
+    </item>
     <item>
       <title>Trade Republic: Das beste AV-Depot-Angebot auf dem Markt?</title>
       <link>https://www.finanztip.de/daily/web/trade-republic-das-beste-av-depot-angebot-auf-dem-markt/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/stromsteuer-sinkt-was-heisst-das-fuer-deinen-stromvertrag/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/stromsteuer-sinkt-was-heisst-das-fuer-deinen-stromvertrag/</guid>
       <pubDate>Wed, 18 Nov 2026 10:31:17 GMT</pubDate>
-    </item>
-    <item>
-      <title>Deine Rente: So findest Du heraus, was Dir später fehlt</title>
-      <link>https://www.finanztip.de/daily/web/deine-rente-so-findest-du-heraus-was-dir-spaeter-fehlt/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/deine-rente-so-findest-du-heraus-was-dir-spaeter-fehlt/</guid>
-      <pubDate>Wed, 18 Nov 2026 08:06:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
