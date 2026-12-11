@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:05:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:35:59 GMT</lastBuildDate>
+    <item>
+      <title>Organspende: Künftig musst Du widersprechen</title>
+      <link>https://www.finanztip.de/daily/organspende-warum-du-mit-deiner-entscheidung-nicht-bis-2030-warten-solltest/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/organspende-warum-du-mit-deiner-entscheidung-nicht-bis-2030-warten-solltest/</guid>
+      <pubDate>Fri, 11 Dec 2026 13:35:59 GMT</pubDate>
+    </item>
     <item>
       <title>D-You: Was die digitale Brieftasche über Dich verrät</title>
       <link>https://www.finanztip.de/daily/web/d-you-was-die-digitale-brieftasche-ueber-dich-verraet/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/im-schnitt-120-prozent-aufschlag-wer-ans-steuer-darf-macht-den-unterschied/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/im-schnitt-120-prozent-aufschlag-wer-ans-steuer-darf-macht-den-unterschied/</guid>
       <pubDate>Wed, 18 Nov 2026 13:05:25 GMT</pubDate>
-    </item>
-    <item>
-      <title>Stromsteuer sinkt: Was heißt das für Deinen Stromvertrag?</title>
-      <link>https://www.finanztip.de/daily/stromsteuer-sinkt-was-heisst-das-fuer-deinen-stromvertrag/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/stromsteuer-sinkt-was-heisst-das-fuer-deinen-stromvertrag/</guid>
-      <pubDate>Wed, 18 Nov 2026 10:31:17 GMT</pubDate>
     </item>
   </channel>
 </rss>
