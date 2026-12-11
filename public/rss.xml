@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Thu, 10 Dec 2026 17:01:18 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:05:59 GMT</lastBuildDate>
+    <item>
+      <title>Trade Republic: Das beste AV-Depot-Angebot auf dem Markt?</title>
+      <link>https://www.finanztip.de/daily/web/trade-republic-das-beste-av-depot-angebot-auf-dem-markt/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/trade-republic-das-beste-av-depot-angebot-auf-dem-markt/</guid>
+      <pubDate>Fri, 11 Dec 2026 07:05:59 GMT</pubDate>
+    </item>
     <item>
       <title>Zinsen steigen weiter: Jetzt neuer EZB-Turbo?</title>
       <link>https://www.finanztip.de/daily/zinsen-steigen-weiter-jetzt-neuer-ezb-turbo/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/deine-rente-so-findest-du-heraus-was-dir-spaeter-fehlt/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/deine-rente-so-findest-du-heraus-was-dir-spaeter-fehlt/</guid>
       <pubDate>Wed, 18 Nov 2026 08:06:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Gratis-Orders und mehr Zinsen: Nordnet lockt zum Deutschlandstart</title>
-      <link>https://www.finanztip.de/daily/web/gratis-orders-und-mehr-zinsen-nordnet-lockt-zum-deutschlandstart/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/gratis-orders-und-mehr-zinsen-nordnet-lockt-zum-deutschlandstart/</guid>
-      <pubDate>Wed, 18 Nov 2026 05:36:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
