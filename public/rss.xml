@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:05:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:05:45 GMT</lastBuildDate>
+    <item>
+      <title>4K-Streaming: So prüfst Du, ob sich der Aufpreis lohnt</title>
+      <link>https://www.finanztip.de/daily/web/4k-streaming-so-pruefst-du-ob-sich-der-aufpreis-lohnt/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/4k-streaming-so-pruefst-du-ob-sich-der-aufpreis-lohnt/</guid>
+      <pubDate>Sat, 12 Dec 2026 06:05:45 GMT</pubDate>
+    </item>
     <item>
       <title>Fressen die Steuern Deinen Vorteil auf?</title>
       <link>https://www.finanztip.de/daily/fressen-die-steuern-deinen-vorteil-auf/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/dazn-kassierte-zu-viel-was-jetzt-fuer-dich-drin-ist/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/dazn-kassierte-zu-viel-was-jetzt-fuer-dich-drin-ist/</guid>
       <pubDate>Wed, 18 Nov 2026 14:45:28 GMT</pubDate>
-    </item>
-    <item>
-      <title>DAZN-Urteil: Preiserhöhung war unzulässig – So bekommst Du Dein Geld zurück</title>
-      <link>https://www.finanztip.de/daily/web/dazn-urteil-so-forderst-du-zu-viel-gezahltes-geld-zurueck/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/dazn-urteil-so-forderst-du-zu-viel-gezahltes-geld-zurueck/</guid>
-      <pubDate>Wed, 18 Nov 2026 14:20:27 GMT</pubDate>
     </item>
   </channel>
 </rss>
