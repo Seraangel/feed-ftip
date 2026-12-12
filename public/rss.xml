@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:05:45 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:05:43 GMT</lastBuildDate>
+    <item>
+      <title>Brauchst Du ab 2027 einen neuen Energieausweis für Dein Haus?</title>
+      <link>https://www.finanztip.de/daily/web/brauchst-du-ab-2027-einen-neuen-energieausweis-fuer-dein-haus/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/brauchst-du-ab-2027-einen-neuen-energieausweis-fuer-dein-haus/</guid>
+      <pubDate>Sat, 12 Dec 2026 12:05:43 GMT</pubDate>
+    </item>
     <item>
       <title>4K-Streaming: So prüfst Du, ob sich der Aufpreis lohnt</title>
       <link>https://www.finanztip.de/daily/web/4k-streaming-so-pruefst-du-ob-sich-der-aufpreis-lohnt/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/comdirect-drei-jahre-kostenlos-welche-kosten-danach-drohen/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/comdirect-drei-jahre-kostenlos-welche-kosten-danach-drohen/</guid>
       <pubDate>Wed, 18 Nov 2026 15:05:41 GMT</pubDate>
-    </item>
-    <item>
-      <title>DAZN kassierte zu viel: Was jetzt für Dich drin ist</title>
-      <link>https://www.finanztip.de/daily/web/dazn-kassierte-zu-viel-was-jetzt-fuer-dich-drin-ist/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/dazn-kassierte-zu-viel-was-jetzt-fuer-dich-drin-ist/</guid>
-      <pubDate>Wed, 18 Nov 2026 14:45:28 GMT</pubDate>
     </item>
   </channel>
 </rss>
