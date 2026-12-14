@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Sun, 13 Dec 2026 15:05:52 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:05:55 GMT</lastBuildDate>
+    <item>
+      <title>Warum Dich eine Garantie bei der Altersvorsorge teuer zu stehen kommen kann</title>
+      <link>https://www.finanztip.de/daily/web/die-garantie-falle-wiederholt-die-neue-altersvorsorge-den-riester-fehler/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/die-garantie-falle-wiederholt-die-neue-altersvorsorge-den-riester-fehler/</guid>
+      <pubDate>Mon, 14 Dec 2026 06:05:55 GMT</pubDate>
+    </item>
     <item>
       <title>AV-Depot: Wann Deine Krankenkasse mitkassiert</title>
       <link>https://www.finanztip.de/daily/av-depot-wann-deine-krankenkasse-mitkassiert/</link>
@@ -599,12 +605,6 @@
       <title>8.000 Aktien, aber trotzdem 60 Prozent USA – ist der ACWI IMI wirklich breit gestreut?</title>
       <link>https://www.finanztip.de/daily/web/8000-aktien-aber-trotzdem-60-prozent-usa-ist-der-acwi-imi-wirklich-breit-gestreut/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/8000-aktien-aber-trotzdem-60-prozent-usa-ist-der-acwi-imi-wirklich-breit-gestreut/</guid>
-      <pubDate>Thu, 19 Nov 2026 06:05:25 GMT</pubDate>
-    </item>
-    <item>
-      <title>Auf Herbstlaub gestürzt: Wann Du Schadenersatz verlangen kannst</title>
-      <link>https://www.finanztip.de/daily/web/auf-herbstlaub-gestuerzt-wann-du-schadenersatz-verlangen-kannst/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/auf-herbstlaub-gestuerzt-wann-du-schadenersatz-verlangen-kannst/</guid>
       <pubDate>Thu, 19 Nov 2026 06:05:25 GMT</pubDate>
     </item>
   </channel>
