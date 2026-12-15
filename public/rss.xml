@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:05:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:36:02 GMT</lastBuildDate>
+    <item>
+      <title>Drei Varianten fürs AV-Depot: Das bietet Trade Republic</title>
+      <link>https://www.finanztip.de/daily/web/drei-varianten-fuers-av-depot-das-bietet-trade-republic/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/drei-varianten-fuers-av-depot-das-bietet-trade-republic/</guid>
+      <pubDate>Tue, 15 Dec 2026 15:36:02 GMT</pubDate>
+    </item>
     <item>
       <title>Ihr zieht zusammen – welchen Internetvertrag behaltet Ihr?</title>
       <link>https://www.finanztip.de/daily/ihr-zieht-zusammen-welchen-internetvertrag-behaltet-ihr/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/anthropic-feiert-milliarden-boersengang-was-du-als-anleger-beachten-solltest/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/anthropic-feiert-milliarden-boersengang-was-du-als-anleger-beachten-solltest/</guid>
       <pubDate>Thu, 19 Nov 2026 17:30:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>Pelletheizung tauschen: Bald könnte viel Förderung wegfallen</title>
-      <link>https://www.finanztip.de/daily/web/pelletheizung-tauschen-bald-koennte-viel-foerderung-wegfallen/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/pelletheizung-tauschen-bald-koennte-viel-foerderung-wegfallen/</guid>
-      <pubDate>Thu, 19 Nov 2026 15:05:25 GMT</pubDate>
     </item>
   </channel>
 </rss>
