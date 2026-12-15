@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:05:58 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:10:55 GMT</lastBuildDate>
+    <item>
+      <title>Zins-Hammer beim Tagesgeld: Was hinter den 6 % steckt</title>
+      <link>https://www.finanztip.de/daily/zins-hammer-beim-tagesgeld-was-hinter-den-6-steckt/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/zins-hammer-beim-tagesgeld-was-hinter-den-6-steckt/</guid>
+      <pubDate>Tue, 15 Dec 2026 09:10:55 GMT</pubDate>
+    </item>
     <item>
       <title>Krankenkassenbonus: Wann er Deinen Steuervorteil schmälert</title>
       <link>https://www.finanztip.de/daily/web/krankenkassenbonus-wann-er-deinen-steuervorteil-schmaelert/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/adventskranz-brennt-nur-so-zahlt-deine-versicherung/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/adventskranz-brennt-nur-so-zahlt-deine-versicherung/</guid>
       <pubDate>Thu, 19 Nov 2026 13:05:26 GMT</pubDate>
-    </item>
-    <item>
-      <title>Bank verweigert Geld nach Phishing? Dieses EuGH-Urteil stärkt Deine Rechte</title>
-      <link>https://www.finanztip.de/daily/web/bank-verweigert-geld-nach-phishing-dieses-eugh-urteil-staerkt-deine-rechte/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/bank-verweigert-geld-nach-phishing-dieses-eugh-urteil-staerkt-deine-rechte/</guid>
-      <pubDate>Thu, 19 Nov 2026 11:05:30 GMT</pubDate>
     </item>
   </channel>
 </rss>
