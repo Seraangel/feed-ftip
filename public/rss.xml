@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:36:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:05:55 GMT</lastBuildDate>
+    <item>
+      <title>AV-Depot: So viel bleibt Dir nach Steuern</title>
+      <link>https://www.finanztip.de/daily/web/av-depot-so-viel-bleibt-dir-nach-steuern/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/av-depot-so-viel-bleibt-dir-nach-steuern/</guid>
+      <pubDate>Tue, 15 Dec 2026 16:05:55 GMT</pubDate>
+    </item>
     <item>
       <title>Drei Varianten fürs AV-Depot: Das bietet Trade Republic</title>
       <link>https://www.finanztip.de/daily/web/drei-varianten-fuers-av-depot-das-bietet-trade-republic/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/kfz-versicherung-fuer-2027-solltest-du-jetzt-anders-vergleichen/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/kfz-versicherung-fuer-2027-solltest-du-jetzt-anders-vergleichen/</guid>
       <pubDate>Fri, 20 Nov 2026 08:05:34 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anthropic feiert Milliarden-Börsengang: Was Du als Anleger beachten solltest</title>
-      <link>https://www.finanztip.de/daily/web/anthropic-feiert-milliarden-boersengang-was-du-als-anleger-beachten-solltest/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/anthropic-feiert-milliarden-boersengang-was-du-als-anleger-beachten-solltest/</guid>
-      <pubDate>Thu, 19 Nov 2026 17:30:26 GMT</pubDate>
     </item>
   </channel>
 </rss>
