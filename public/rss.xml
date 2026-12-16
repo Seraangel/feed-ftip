@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:05:57 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:41:00 GMT</lastBuildDate>
+    <item>
+      <title>Neue Gasheizung: Warum Du sie möglicherweise nicht so lange nutzen kannst wie gedacht</title>
+      <link>https://www.finanztip.de/daily/web/neue-gasheizung-warum-du-sie-moeglicherweise-nicht-so-lange-nutzen-kannst-wie-gedacht/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/neue-gasheizung-warum-du-sie-moeglicherweise-nicht-so-lange-nutzen-kannst-wie-gedacht/</guid>
+      <pubDate>Wed, 16 Dec 2026 11:41:00 GMT</pubDate>
+    </item>
     <item>
       <title>Kündigungsfrist vorbei? So bekommst Du Deine Autoversicherung trotzdem noch günstiger</title>
       <link>https://www.finanztip.de/daily/web/kuendigungsfrist-vorbei-so-bekommst-du-deine-autoversicherung-trotzdem-noch-guenstiger/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/anthropic-aktie-ist-sie-bald-auch-in-deinem-etf/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/anthropic-aktie-ist-sie-bald-auch-in-deinem-etf/</guid>
       <pubDate>Sun, 22 Nov 2026 06:05:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>Deine Rente: So findest Du heraus, was Dir später fehlt</title>
-      <link>https://www.finanztip.de/daily/deine-rente-so-findest-du-heraus-was-dir-spaeter-fehlt/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/deine-rente-so-findest-du-heraus-was-dir-spaeter-fehlt/</guid>
-      <pubDate>Sat, 21 Nov 2026 17:05:23 GMT</pubDate>
     </item>
   </channel>
 </rss>
