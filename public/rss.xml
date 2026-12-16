@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:06:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:05:59 GMT</lastBuildDate>
+    <item>
+      <title>Wie komme ich an das Geld aus dem AV Depot?</title>
+      <link>https://www.finanztip.de/daily/web/wie-komme-ich-an-das-geld-aus-dem-av-depot/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/wie-komme-ich-an-das-geld-aus-dem-av-depot/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:05:59 GMT</pubDate>
+    </item>
     <item>
       <title>Warum Du auf Reisen besser zwei Karten dabeihast</title>
       <link>https://www.finanztip.de/daily/web/warum-du-auf-reisen-besser-zwei-karten-dabeihast/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/ist-der-ftse-global-all-cap-der-bessere-weltindex/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/ist-der-ftse-global-all-cap-der-bessere-weltindex/</guid>
       <pubDate>Mon, 23 Nov 2026 15:01:03 GMT</pubDate>
-    </item>
-    <item>
-      <title>Elementarschäden: Versicherungspflicht für Wohngebäude soll kommen</title>
-      <link>https://www.finanztip.de/daily/web/elementarschaeden-versicherungspflicht-fuer-wohngebaeude-soll-kommen/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/elementarschaeden-versicherungspflicht-fuer-wohngebaeude-soll-kommen/</guid>
-      <pubDate>Sun, 22 Nov 2026 12:10:22 GMT</pubDate>
     </item>
   </channel>
 </rss>
