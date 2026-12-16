@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:05:54 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:06:00 GMT</lastBuildDate>
+    <item>
+      <title>Gasrechnung: Hast Du Dir Deine CO₂-Kosten schon zurückgeholt?</title>
+      <link>https://www.finanztip.de/daily/gasrechnung-hast-du-dir-deine-co2-kosten-schon-zurueckgeholt/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/gasrechnung-hast-du-dir-deine-co2-kosten-schon-zurueckgeholt/</guid>
+      <pubDate>Wed, 16 Dec 2026 05:06:00 GMT</pubDate>
+    </item>
     <item>
       <title>Pflegereform beschlossen: Was Du unbedingt noch bis Jahresende tun solltest</title>
       <link>https://www.finanztip.de/daily/pflegereform-beschlossen-was-du-unbedingt-noch-bis-jahresende-tun-solltest/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/dispo-ausgeschoepft-wird-deine-miete-noch-abgebucht/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/dispo-ausgeschoepft-wird-deine-miete-noch-abgebucht/</guid>
       <pubDate>Fri, 20 Nov 2026 08:40:38 GMT</pubDate>
-    </item>
-    <item>
-      <title>Für Unterstützer: So handelst Du sicher bei Trennung und Scheidung</title>
-      <link>https://www.finanztip.de/daily/fuer-unterstuetzer-so-handelst-du-sicher-bei-trennung-und-scheidung/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/fuer-unterstuetzer-so-handelst-du-sicher-bei-trennung-und-scheidung/</guid>
-      <pubDate>Fri, 20 Nov 2026 08:25:33 GMT</pubDate>
     </item>
   </channel>
 </rss>
