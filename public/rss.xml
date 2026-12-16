@@ -6,7 +6,19 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Wed, 16 Dec 2026 05:06:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:05:55 GMT</lastBuildDate>
+    <item>
+      <title>Sechs Gründe, warum Du Deine Rürup-Rente beitragsfrei stellen und ins AV-Depot einzahlen solltest</title>
+      <link>https://www.finanztip.de/daily/web/sechs-gruende-warum-du-deine-ruerup-rente-beitragsfrei-stellen-und-ins-av-depot-einzahlen-solltest/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/sechs-gruende-warum-du-deine-ruerup-rente-beitragsfrei-stellen-und-ins-av-depot-einzahlen-solltest/</guid>
+      <pubDate>Wed, 16 Dec 2026 06:05:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wärmepumpe im Altbau: Dieser Test ist wichtiger als das Baujahr</title>
+      <link>https://www.finanztip.de/daily/web/waermepumpe-im-altbau-dieser-test-ist-wichtiger-als-das-baujahr/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/waermepumpe-im-altbau-dieser-test-ist-wichtiger-als-das-baujahr/</guid>
+      <pubDate>Wed, 16 Dec 2026 06:05:55 GMT</pubDate>
+    </item>
     <item>
       <title>Gasrechnung: Hast Du Dir Deine CO₂-Kosten schon zurückgeholt?</title>
       <link>https://www.finanztip.de/daily/gasrechnung-hast-du-dir-deine-co2-kosten-schon-zurueckgeholt/</link>
@@ -594,18 +606,6 @@
       <link>https://www.finanztip.de/daily/web/heizkosten-senken-ohne-grosse-sanierung-pruefe-die-rohre-in-deinem-keller/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/heizkosten-senken-ohne-grosse-sanierung-pruefe-die-rohre-in-deinem-keller/</guid>
       <pubDate>Sat, 21 Nov 2026 12:10:23 GMT</pubDate>
-    </item>
-    <item>
-      <title>FTSE Global All Cap: Der bessere Weltindex?</title>
-      <link>https://www.finanztip.de/daily/web/ftse-global-all-cap-der-bessere-weltindex/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/ftse-global-all-cap-der-bessere-weltindex/</guid>
-      <pubDate>Sat, 21 Nov 2026 05:05:29 GMT</pubDate>
-    </item>
-    <item>
-      <title>Dispo ausgeschöpft: Wird Deine Miete noch abgebucht?</title>
-      <link>https://www.finanztip.de/daily/web/dispo-ausgeschoepft-wird-deine-miete-noch-abgebucht/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/dispo-ausgeschoepft-wird-deine-miete-noch-abgebucht/</guid>
-      <pubDate>Fri, 20 Nov 2026 08:40:38 GMT</pubDate>
     </item>
   </channel>
 </rss>
