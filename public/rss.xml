@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:05:43 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:05:45 GMT</lastBuildDate>
+    <item>
+      <title>MagentaTV Smart+: Für wen sich das Abo-Hopping-Angebot lohnt</title>
+      <link>https://www.finanztip.de/daily/web/magentatv-smart-fuer-wen-sich-das-abo-hopping-angebot-lohnt/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/magentatv-smart-fuer-wen-sich-das-abo-hopping-angebot-lohnt/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:05:45 GMT</pubDate>
+    </item>
     <item>
       <title>Cyberattacken auf Versicherer und Vergleichsportale – bist Du betroffen?</title>
       <link>https://www.finanztip.de/daily/web/cyberattacken-auf-versicherer-und-vergleichsportale-bist-du-betroffen/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/deine-karte-ist-kostenlos-der-geldautomat-vielleicht-nicht/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/deine-karte-ist-kostenlos-der-geldautomat-vielleicht-nicht/</guid>
       <pubDate>Tue, 24 Nov 2026 17:55:36 GMT</pubDate>
-    </item>
-    <item>
-      <title>Neue ING-Kreditkarte: Bequem abrechnen – aber zu welchem Preis?</title>
-      <link>https://www.finanztip.de/daily/web/neue-ing-kreditkarte-bequem-abrechnen-aber-zu-welchem-preis/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/neue-ing-kreditkarte-bequem-abrechnen-aber-zu-welchem-preis/</guid>
-      <pubDate>Tue, 24 Nov 2026 08:20:33 GMT</pubDate>
     </item>
   </channel>
 </rss>
