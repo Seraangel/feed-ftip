@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:10:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:06:01 GMT</lastBuildDate>
+    <item>
+      <title>Haus sanieren: Dieser Steuervorteil soll 2027 deutlich schrumpfen</title>
+      <link>https://www.finanztip.de/daily/web/haus-sanieren-dieser-steuervorteil-soll-2027-deutlich-schrumpfen/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/haus-sanieren-dieser-steuervorteil-soll-2027-deutlich-schrumpfen/</guid>
+      <pubDate>Thu, 17 Dec 2026 15:06:01 GMT</pubDate>
+    </item>
     <item>
       <title>Wechsel zur Wärmepumpe: Stilllegen von Gasanschluss bald kostenlos</title>
       <link>https://www.finanztip.de/daily/web/wechsel-zur-waermepumpe-stilllegen-von-gasanschluss-bald-kostenlos/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/black-friday-neue-kreditregeln-fuers-spaetere-bezahlen/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/black-friday-neue-kreditregeln-fuers-spaetere-bezahlen/</guid>
       <pubDate>Wed, 25 Nov 2026 06:35:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>Doppelt gegen Pannen abgesichert? So kannst Du Kosten senken</title>
-      <link>https://www.finanztip.de/daily/web/doppelt-gegen-pannen-abgesichert-so-kannst-du-kosten-senken/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/doppelt-gegen-pannen-abgesichert-so-kannst-du-kosten-senken/</guid>
-      <pubDate>Wed, 25 Nov 2026 06:20:47 GMT</pubDate>
     </item>
   </channel>
 </rss>
