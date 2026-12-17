@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:06:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:06:00 GMT</lastBuildDate>
+    <item>
+      <title>Diese Krankenkassen werden 2027 günstiger</title>
+      <link>https://www.finanztip.de/daily/diese-krankenkassen-werden-2027-guenstiger/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/diese-krankenkassen-werden-2027-guenstiger/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:06:00 GMT</pubDate>
+    </item>
     <item>
       <title>Haus sanieren: Dieser Steuervorteil soll 2027 deutlich schrumpfen</title>
       <link>https://www.finanztip.de/daily/web/haus-sanieren-dieser-steuervorteil-soll-2027-deutlich-schrumpfen/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/mehrere-depots-bei-scalable-was-du-damit-machen-kannst/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/mehrere-depots-bei-scalable-was-du-damit-machen-kannst/</guid>
       <pubDate>Wed, 25 Nov 2026 14:21:13 GMT</pubDate>
-    </item>
-    <item>
-      <title>Black Friday: Neue Kreditregeln fürs spätere Bezahlen</title>
-      <link>https://www.finanztip.de/daily/web/black-friday-neue-kreditregeln-fuers-spaetere-bezahlen/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/black-friday-neue-kreditregeln-fuers-spaetere-bezahlen/</guid>
-      <pubDate>Wed, 25 Nov 2026 06:35:43 GMT</pubDate>
     </item>
   </channel>
 </rss>
