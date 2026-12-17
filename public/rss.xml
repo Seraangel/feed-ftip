@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:06:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:35:44 GMT</lastBuildDate>
+    <item>
+      <title>Erneuter Cyberangriff bei Verivox: Was Du jetzt tun kannst</title>
+      <link>https://www.finanztip.de/daily/web/erneuter-cyberangriff-bei-verivox-was-du-jetzt-tun-kannst/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/erneuter-cyberangriff-bei-verivox-was-du-jetzt-tun-kannst/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:35:44 GMT</pubDate>
+    </item>
     <item>
       <title>Diese Krankenkassen werden 2027 günstiger</title>
       <link>https://www.finanztip.de/daily/diese-krankenkassen-werden-2027-guenstiger/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/black-friday-achtung-vor-versehentlich-abgeschlossenen-versicherungen/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/black-friday-achtung-vor-versehentlich-abgeschlossenen-versicherungen/</guid>
       <pubDate>Wed, 25 Nov 2026 16:26:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Mehrere Depots bei Scalable: Was Du damit machen kannst</title>
-      <link>https://www.finanztip.de/daily/web/mehrere-depots-bei-scalable-was-du-damit-machen-kannst/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/mehrere-depots-bei-scalable-was-du-damit-machen-kannst/</guid>
-      <pubDate>Wed, 25 Nov 2026 14:21:13 GMT</pubDate>
     </item>
   </channel>
 </rss>
