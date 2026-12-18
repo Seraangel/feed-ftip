@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:05:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:55:47 GMT</lastBuildDate>
+    <item>
+      <title>12-Uhr-Regel fällt, Spritpreisdeckel kommt: Wann Du jetzt am besten tankst</title>
+      <link>https://www.finanztip.de/daily/12-uhr-regel-faellt-spritpreisdeckel-kommt-was-du-wissen-musst/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/12-uhr-regel-faellt-spritpreisdeckel-kommt-was-du-wissen-musst/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:55:47 GMT</pubDate>
+    </item>
     <item>
       <title>Lohnt sich … ein AV-Depot mit Garantie?</title>
       <link>https://www.finanztip.de/daily/lohnt-sich-ein-av-depot-mit-garantie/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/500000-eur-im-depot-wie-lange-brauchst-du-dafuer/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/500000-eur-im-depot-wie-lange-brauchst-du-dafuer/</guid>
       <pubDate>Thu, 26 Nov 2026 09:36:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Freiwillig versichert? AV-Depot kann Beiträge erhöhen</title>
-      <link>https://www.finanztip.de/daily/web/freiwillig-versichert-av-depot-kann-beitraege-erhoehen/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/freiwillig-versichert-av-depot-kann-beitraege-erhoehen/</guid>
-      <pubDate>Thu, 26 Nov 2026 06:06:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
