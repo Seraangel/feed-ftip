@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 18 Dec 2026 06:05:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:05:47 GMT</lastBuildDate>
+    <item>
+      <title>Lohnt sich … ein AV-Depot mit Garantie?</title>
+      <link>https://www.finanztip.de/daily/lohnt-sich-ein-av-depot-mit-garantie/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/lohnt-sich-ein-av-depot-mit-garantie/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:05:47 GMT</pubDate>
+    </item>
     <item>
       <title>Mehr Onlineshops nehmen Wero: Spielt Deine Bank mit?</title>
       <link>https://www.finanztip.de/daily/mehr-onlineshops-nehmen-wero-spielt-deine-bank-mit/</link>
@@ -599,12 +605,6 @@
       <title>Freiwillig versichert? AV-Depot kann Beiträge erhöhen</title>
       <link>https://www.finanztip.de/daily/web/freiwillig-versichert-av-depot-kann-beitraege-erhoehen/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/freiwillig-versichert-av-depot-kann-beitraege-erhoehen/</guid>
-      <pubDate>Thu, 26 Nov 2026 06:06:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>HELD kostet nur 0,04 Prozent – diese Welt-ETFs sind besonders günstig</title>
-      <link>https://www.finanztip.de/daily/web/held-kostet-nur-004-prozent-diese-welt-etfs-sind-besonders-guenstig/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/held-kostet-nur-004-prozent-diese-welt-etfs-sind-besonders-guenstig/</guid>
       <pubDate>Thu, 26 Nov 2026 06:06:08 GMT</pubDate>
     </item>
   </channel>
