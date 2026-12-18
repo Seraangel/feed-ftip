@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Thu, 17 Dec 2026 17:35:44 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:05:50 GMT</lastBuildDate>
+    <item>
+      <title>Neues Risiko bei der Gasheizung: Nur noch 7 Jahre nutzbar?</title>
+      <link>https://www.finanztip.de/daily/neues-risiko-bei-der-gasheizung-nur-noch-7-jahre-nutzbar/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/neues-risiko-bei-der-gasheizung-nur-noch-7-jahre-nutzbar/</guid>
+      <pubDate>Fri, 18 Dec 2026 05:05:50 GMT</pubDate>
+    </item>
     <item>
       <title>Erneuter Cyberangriff bei Verivox: Was Du jetzt tun kannst</title>
       <link>https://www.finanztip.de/daily/web/erneuter-cyberangriff-bei-verivox-was-du-jetzt-tun-kannst/</link>
@@ -599,12 +605,6 @@
       <title>AV-Depot: Für wen jetzt mehr drin ist</title>
       <link>https://www.finanztip.de/daily/av-depot-fuer-wen-jetzt-mehr-drin-ist/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/av-depot-fuer-wen-jetzt-mehr-drin-ist/</guid>
-      <pubDate>Wed, 25 Nov 2026 16:26:10 GMT</pubDate>
-    </item>
-    <item>
-      <title>Black Friday: Achtung vor versehentlich abgeschlossenen Versicherungen</title>
-      <link>https://www.finanztip.de/daily/web/black-friday-achtung-vor-versehentlich-abgeschlossenen-versicherungen/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/black-friday-achtung-vor-versehentlich-abgeschlossenen-versicherungen/</guid>
       <pubDate>Wed, 25 Nov 2026 16:26:10 GMT</pubDate>
     </item>
   </channel>
