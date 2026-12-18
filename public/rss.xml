@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:55:47 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:05:51 GMT</lastBuildDate>
+    <item>
+      <title>Neue Wärmepumpe? Prüfe, ob Deine Versicherung sie abdeckt</title>
+      <link>https://www.finanztip.de/daily/web/neue-waermepumpe-pruefe-ob-deine-versicherung-sie-abdeckt/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/neue-waermepumpe-pruefe-ob-deine-versicherung-sie-abdeckt/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:05:51 GMT</pubDate>
+    </item>
     <item>
       <title>12-Uhr-Regel fällt, Spritpreisdeckel kommt: Wann Du jetzt am besten tankst</title>
       <link>https://www.finanztip.de/daily/12-uhr-regel-faellt-spritpreisdeckel-kommt-was-du-wissen-musst/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/netflix-werbung-akzeptieren-108-euro-im-jahr-sparen/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/netflix-werbung-akzeptieren-108-euro-im-jahr-sparen/</guid>
       <pubDate>Thu, 26 Nov 2026 11:06:18 GMT</pubDate>
-    </item>
-    <item>
-      <title>500.000 € im Depot: Wie lange brauchst Du dafür?</title>
-      <link>https://www.finanztip.de/daily/500000-eur-im-depot-wie-lange-brauchst-du-dafuer/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/500000-eur-im-depot-wie-lange-brauchst-du-dafuer/</guid>
-      <pubDate>Thu, 26 Nov 2026 09:36:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
