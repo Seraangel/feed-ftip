@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:05:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:05:47 GMT</lastBuildDate>
+    <item>
+      <title>Mehr Onlineshops nehmen Wero: Spielt Deine Bank mit?</title>
+      <link>https://www.finanztip.de/daily/mehr-onlineshops-nehmen-wero-spielt-deine-bank-mit/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/mehr-onlineshops-nehmen-wero-spielt-deine-bank-mit/</guid>
+      <pubDate>Fri, 18 Dec 2026 06:05:47 GMT</pubDate>
+    </item>
     <item>
       <title>Neues Risiko bei der Gasheizung: Nur noch 7 Jahre nutzbar?</title>
       <link>https://www.finanztip.de/daily/neues-risiko-bei-der-gasheizung-nur-noch-7-jahre-nutzbar/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/held-kostet-nur-004-prozent-diese-welt-etfs-sind-besonders-guenstig/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/held-kostet-nur-004-prozent-diese-welt-etfs-sind-besonders-guenstig/</guid>
       <pubDate>Thu, 26 Nov 2026 06:06:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>AV-Depot: Für wen jetzt mehr drin ist</title>
-      <link>https://www.finanztip.de/daily/av-depot-fuer-wen-jetzt-mehr-drin-ist/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/av-depot-fuer-wen-jetzt-mehr-drin-ist/</guid>
-      <pubDate>Wed, 25 Nov 2026 16:26:10 GMT</pubDate>
     </item>
   </channel>
 </rss>
