@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:05:51 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:05:51 GMT</lastBuildDate>
+    <item>
+      <title>BSI warnt vor Schadsoftware: Was beim Tablet-Kauf zählt</title>
+      <link>https://www.finanztip.de/daily/bsi-warnt-vor-schadsoftware-was-beim-tablet-kauf-zaehlt/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/bsi-warnt-vor-schadsoftware-was-beim-tablet-kauf-zaehlt/</guid>
+      <pubDate>Sat, 19 Dec 2026 06:05:51 GMT</pubDate>
+    </item>
     <item>
       <title>Neue Wärmepumpe? Prüfe, ob Deine Versicherung sie abdeckt</title>
       <link>https://www.finanztip.de/daily/web/neue-waermepumpe-pruefe-ob-deine-versicherung-sie-abdeckt/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/preiserhoehungs-trick-bei-strom-und-gas-wir-warnen-vor-dieser-e-mail/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/preiserhoehungs-trick-bei-strom-und-gas-wir-warnen-vor-dieser-e-mail/</guid>
       <pubDate>Thu, 26 Nov 2026 15:36:11 GMT</pubDate>
-    </item>
-    <item>
-      <title>Netflix: Werbung akzeptieren, 108 Euro im Jahr sparen</title>
-      <link>https://www.finanztip.de/daily/web/netflix-werbung-akzeptieren-108-euro-im-jahr-sparen/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/netflix-werbung-akzeptieren-108-euro-im-jahr-sparen/</guid>
-      <pubDate>Thu, 26 Nov 2026 11:06:18 GMT</pubDate>
     </item>
   </channel>
 </rss>
