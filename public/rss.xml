@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:05:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:45:53 GMT</lastBuildDate>
+    <item>
+      <title>Vivid vergibt LU-Ibans: Was Du vor dem Kontowechsel prüfen solltest</title>
+      <link>https://www.finanztip.de/daily/web/vivid-vergibt-lu-ibans-was-du-vor-dem-kontowechsel-pruefen-solltest/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/vivid-vergibt-lu-ibans-was-du-vor-dem-kontowechsel-pruefen-solltest/</guid>
+      <pubDate>Mon, 21 Dec 2026 16:45:53 GMT</pubDate>
+    </item>
     <item>
       <title>Aldi Talk verkauft jetzt Handys mit Tarif: Lohnt sich das?</title>
       <link>https://www.finanztip.de/daily/web/aldi-talk-verkauft-jetzt-handys-mit-tarif-lohnt-sich-das/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/tk-dak-firmus-diese-krankenkassen-wollen-2027-nicht-teurer-werden/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/tk-dak-firmus-diese-krankenkassen-wollen-2027-nicht-teurer-werden/</guid>
       <pubDate>Sat, 28 Nov 2026 07:06:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>ING: 200 Euro fürs neue Konto – lohnt sich der Wechsel?</title>
-      <link>https://www.finanztip.de/daily/web/200-euro-fuers-neue-konto-lohnt-sich-der-wechsel/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/200-euro-fuers-neue-konto-lohnt-sich-der-wechsel/</guid>
-      <pubDate>Sat, 28 Nov 2026 06:06:08 GMT</pubDate>
     </item>
   </channel>
 </rss>
