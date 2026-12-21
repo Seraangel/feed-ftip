@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:05:51 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:05:49 GMT</lastBuildDate>
+    <item>
+      <title>Warum Deine Kreditkarte im Ausland abgelehnt wird</title>
+      <link>https://www.finanztip.de/daily/web/warum-deine-kreditkarte-im-ausland-abgelehnt-wird/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/warum-deine-kreditkarte-im-ausland-abgelehnt-wird/</guid>
+      <pubDate>Mon, 21 Dec 2026 06:05:49 GMT</pubDate>
+    </item>
     <item>
       <title>BU nicht bekommen? Das sind Alternativen</title>
       <link>https://www.finanztip.de/daily/web/bu-nicht-bekommen-das-sind-alternativen/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/das-passiert-bei-finanztip-nachtrag-zum-depot-test/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/das-passiert-bei-finanztip-nachtrag-zum-depot-test/</guid>
       <pubDate>Fri, 27 Nov 2026 08:16:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>ING führt neue "echte" Kreditkarte ein – kostenlos ist sie nicht</title>
-      <link>https://www.finanztip.de/daily/web/ing-fuehrt-neue-echte-kreditkarte-ein-kostenlos-ist-sie-nicht/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/ing-fuehrt-neue-echte-kreditkarte-ein-kostenlos-ist-sie-nicht/</guid>
-      <pubDate>Fri, 27 Nov 2026 08:06:06 GMT</pubDate>
     </item>
   </channel>
 </rss>
