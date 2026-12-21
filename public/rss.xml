@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:05:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:05:49 GMT</lastBuildDate>
+    <item>
+      <title>Aldi Talk verkauft jetzt Handys mit Tarif: Lohnt sich das?</title>
+      <link>https://www.finanztip.de/daily/web/aldi-talk-verkauft-jetzt-handys-mit-tarif-lohnt-sich-das/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/aldi-talk-verkauft-jetzt-handys-mit-tarif-lohnt-sich-das/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:05:49 GMT</pubDate>
+    </item>
     <item>
       <title>Warum Deine Kreditkarte im Ausland abgelehnt wird</title>
       <link>https://www.finanztip.de/daily/web/warum-deine-kreditkarte-im-ausland-abgelehnt-wird/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/200-euro-fuers-neue-konto-lohnt-sich-der-wechsel/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/200-euro-fuers-neue-konto-lohnt-sich-der-wechsel/</guid>
       <pubDate>Sat, 28 Nov 2026 06:06:08 GMT</pubDate>
-    </item>
-    <item>
-      <title>Update zum Finanztip-Depotvergleich: Smartbroker+ zieht (fast) gleich</title>
-      <link>https://www.finanztip.de/daily/das-passiert-bei-finanztip-nachtrag-zum-depot-test/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/das-passiert-bei-finanztip-nachtrag-zum-depot-test/</guid>
-      <pubDate>Fri, 27 Nov 2026 08:16:09 GMT</pubDate>
     </item>
   </channel>
 </rss>
