@@ -6,7 +6,19 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:45:51 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:55:53 GMT</lastBuildDate>
+    <item>
+      <title>4 Steuertipps zum Jahresende: So senkst Du Deine Steuerlast</title>
+      <link>https://www.finanztip.de/daily/4-steuertipps-zum-jahresende-so-senkst-du-deine-steuerlast/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/4-steuertipps-zum-jahresende-so-senkst-du-deine-steuerlast/</guid>
+      <pubDate>Tue, 22 Dec 2026 14:55:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>So spendest Du wirksam – und sparst dabei sogar Steuern</title>
+      <link>https://www.finanztip.de/daily/so-spendest-du-wirksam-und-sparst-dabei-sogar-steuern/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/so-spendest-du-wirksam-und-sparst-dabei-sogar-steuern/</guid>
+      <pubDate>Tue, 22 Dec 2026 14:55:53 GMT</pubDate>
+    </item>
     <item>
       <title>Weniger ausgeben, mehr vom Leben: 6 Tipps vom Frugalisten</title>
       <link>https://www.finanztip.de/daily/weniger-ausgeben-mehr-vom-leben-tipps-vom-frugalisten/</link>
@@ -594,18 +606,6 @@
       <link>https://www.finanztip.de/daily/web/trade-republic-lockt-mit-5-zinsen-lohnt-sich-das-1/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/trade-republic-lockt-mit-5-zinsen-lohnt-sich-das-1/</guid>
       <pubDate>Tue, 01 Dec 2026 16:10:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>150 Euro Selbstbeteiligung: Im Schnitt 15 Prozent weniger Versicherungsbeitrag</title>
-      <link>https://www.finanztip.de/daily/web/150-euro-selbstbeteiligung-im-schnitt-15-prozent-weniger-versicherungsbeitrag-1/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/150-euro-selbstbeteiligung-im-schnitt-15-prozent-weniger-versicherungsbeitrag-1/</guid>
-      <pubDate>Tue, 01 Dec 2026 15:15:44 GMT</pubDate>
-    </item>
-    <item>
-      <title>Altersgerecht umbauen: Warum Du Dich schon jetzt um die Förderung für 2027 kümmern solltest</title>
-      <link>https://www.finanztip.de/daily/web/altersgerecht-umbauen-warum-du-dich-schon-jetzt-um-die-foerderung-fuer-2027-kuemmern-solltest/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/altersgerecht-umbauen-warum-du-dich-schon-jetzt-um-die-foerderung-fuer-2027-kuemmern-solltest/</guid>
-      <pubDate>Tue, 01 Dec 2026 14:55:43 GMT</pubDate>
     </item>
   </channel>
 </rss>
