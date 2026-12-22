@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:55:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:06:11 GMT</lastBuildDate>
+    <item>
+      <title>Fast 3.000 Euro mehr für Gas und Strom: Finanztip warnt vor Energieanbieter-Schreiben</title>
+      <link>https://www.finanztip.de/daily/web/fast-3000-euro-mehr-fuer-gas-und-strom-finanztip-warnt-vor-energieanbieter-schreiben/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/fast-3000-euro-mehr-fuer-gas-und-strom-finanztip-warnt-vor-energieanbieter-schreiben/</guid>
+      <pubDate>Tue, 22 Dec 2026 15:06:11 GMT</pubDate>
+    </item>
     <item>
       <title>4 Steuertipps zum Jahresende: So senkst Du Deine Steuerlast</title>
       <link>https://www.finanztip.de/daily/4-steuertipps-zum-jahresende-so-senkst-du-deine-steuerlast/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/steuerendspurt-2026-mit-diesen-6-hebeln-kannst-du-steuern-sparen/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/steuerendspurt-2026-mit-diesen-6-hebeln-kannst-du-steuern-sparen/</guid>
       <pubDate>Tue, 01 Dec 2026 16:30:42 GMT</pubDate>
-    </item>
-    <item>
-      <title>Trade Republic lockt mit 5 % Zinsen: Lohnt sich das?</title>
-      <link>https://www.finanztip.de/daily/web/trade-republic-lockt-mit-5-zinsen-lohnt-sich-das-1/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/trade-republic-lockt-mit-5-zinsen-lohnt-sich-das-1/</guid>
-      <pubDate>Tue, 01 Dec 2026 16:10:43 GMT</pubDate>
     </item>
   </channel>
 </rss>
