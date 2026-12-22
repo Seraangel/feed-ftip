@@ -6,7 +6,19 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:35:50 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:05:53 GMT</lastBuildDate>
+    <item>
+      <title>3 Red Flags beim AV-Depot</title>
+      <link>https://www.finanztip.de/daily/3-red-flags-beim-av-depot/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/3-red-flags-beim-av-depot/</guid>
+      <pubDate>Tue, 22 Dec 2026 08:05:53 GMT</pubDate>
+    </item>
+    <item>
+      <title>Wer soll entscheiden, wenn Du es nicht mehr kannst?</title>
+      <link>https://www.finanztip.de/daily/web/wer-soll-entscheiden-wenn-du-es-nicht-mehr-kannst/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/wer-soll-entscheiden-wenn-du-es-nicht-mehr-kannst/</guid>
+      <pubDate>Tue, 22 Dec 2026 08:05:53 GMT</pubDate>
+    </item>
     <item>
       <title>Das passiert bei Finanztip inkl. Verlosung</title>
       <link>https://www.finanztip.de/daily/web/das-passiert-bei-finanztip-inkl-verlosung-2/</link>
@@ -594,18 +606,6 @@
       <link>https://www.finanztip.de/daily/web/ing-startet-mit-neuer-echter-kreditkarte-fuer-2388-eur-im-jahr/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/ing-startet-mit-neuer-echter-kreditkarte-fuer-2388-eur-im-jahr/</guid>
       <pubDate>Mon, 30 Nov 2026 15:00:57 GMT</pubDate>
-    </item>
-    <item>
-      <title>Tagesgeld: Diese 8 Fehler solltest Du unbedingt vermeiden</title>
-      <link>https://www.finanztip.de/daily/web/diese-8-tagesgeld-suenden-solltest-du-vermeiden/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/diese-8-tagesgeld-suenden-solltest-du-vermeiden/</guid>
-      <pubDate>Sun, 29 Nov 2026 06:06:19 GMT</pubDate>
-    </item>
-    <item>
-      <title>Mit diesen Leistungen schützt die Wohngebäudeversicherung Dein Haus wirklich</title>
-      <link>https://www.finanztip.de/daily/web/mit-diesen-leistungen-schuetzt-die-wohngebaeudeversicherung-dein-haus-wirklich/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/mit-diesen-leistungen-schuetzt-die-wohngebaeudeversicherung-dein-haus-wirklich/</guid>
-      <pubDate>Sat, 28 Nov 2026 12:01:21 GMT</pubDate>
     </item>
   </channel>
 </rss>
