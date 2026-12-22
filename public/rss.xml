@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:05:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:05:52 GMT</lastBuildDate>
+    <item>
+      <title>Für Unterstützer: Krankenkassenwechsel – Wie viel Du sparen kannst</title>
+      <link>https://www.finanztip.de/daily/fuer-unterstuetzer-krankenkassenwechsel-wie-viel-du-sparen-kannst/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/fuer-unterstuetzer-krankenkassenwechsel-wie-viel-du-sparen-kannst/</guid>
+      <pubDate>Tue, 22 Dec 2026 13:05:52 GMT</pubDate>
+    </item>
     <item>
       <title>BAföG-Rückzahlung: So sicherst Du Dir bis zu 22 Prozent Nachlass</title>
       <link>https://www.finanztip.de/daily/web/bafoeg-rueckzahlung-so-sicherst-du-dir-bis-zu-22-prozent-nachlass/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/zuzahlungen-fuer-medikamente-steigen-2027-wie-du-dir-die-befreiung-sicherst/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/zuzahlungen-fuer-medikamente-steigen-2027-wie-du-dir-die-befreiung-sicherst/</guid>
       <pubDate>Tue, 01 Dec 2026 07:05:54 GMT</pubDate>
-    </item>
-    <item>
-      <title>Heizöl 84,5 Prozent teurer: Was Dein Vermieter nicht abrechnen darf</title>
-      <link>https://www.finanztip.de/daily/web/heizoel-845-prozent-teurer-was-dein-vermieter-nicht-abrechnen-darf/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/heizoel-845-prozent-teurer-was-dein-vermieter-nicht-abrechnen-darf/</guid>
-      <pubDate>Tue, 01 Dec 2026 06:06:05 GMT</pubDate>
     </item>
   </channel>
 </rss>
