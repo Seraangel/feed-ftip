@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:05:53 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:05:53 GMT</lastBuildDate>
+    <item>
+      <title>BAföG-Rückzahlung: So sicherst Du Dir bis zu 22 Prozent Nachlass</title>
+      <link>https://www.finanztip.de/daily/web/bafoeg-rueckzahlung-so-sicherst-du-dir-bis-zu-22-prozent-nachlass/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/bafoeg-rueckzahlung-so-sicherst-du-dir-bis-zu-22-prozent-nachlass/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:05:53 GMT</pubDate>
+    </item>
     <item>
       <title>3 Red Flags beim AV-Depot</title>
       <link>https://www.finanztip.de/daily/3-red-flags-beim-av-depot/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/heizoel-845-prozent-teurer-was-dein-vermieter-nicht-abrechnen-darf/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/heizoel-845-prozent-teurer-was-dein-vermieter-nicht-abrechnen-darf/</guid>
       <pubDate>Tue, 01 Dec 2026 06:06:05 GMT</pubDate>
-    </item>
-    <item>
-      <title>ING startet mit neuer "echter" Kreditkarte – für 23,88 € im Jahr</title>
-      <link>https://www.finanztip.de/daily/web/ing-startet-mit-neuer-echter-kreditkarte-fuer-2388-eur-im-jahr/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/ing-startet-mit-neuer-echter-kreditkarte-fuer-2388-eur-im-jahr/</guid>
-      <pubDate>Mon, 30 Nov 2026 15:00:57 GMT</pubDate>
     </item>
   </channel>
 </rss>
