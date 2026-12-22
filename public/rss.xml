@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:10:46 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:35:50 GMT</lastBuildDate>
+    <item>
+      <title>Das passiert bei Finanztip inkl. Verlosung</title>
+      <link>https://www.finanztip.de/daily/web/das-passiert-bei-finanztip-inkl-verlosung-2/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/das-passiert-bei-finanztip-inkl-verlosung-2/</guid>
+      <pubDate>Tue, 22 Dec 2026 07:35:50 GMT</pubDate>
+    </item>
     <item>
       <title>Riester ins AV-Depot übertragen? So gehst Du vor</title>
       <link>https://www.finanztip.de/daily/riester-ins-av-depot-uebertragen-so-gehst-du-vor/</link>
@@ -599,12 +605,6 @@
       <title>Mit diesen Leistungen schützt die Wohngebäudeversicherung Dein Haus wirklich</title>
       <link>https://www.finanztip.de/daily/web/mit-diesen-leistungen-schuetzt-die-wohngebaeudeversicherung-dein-haus-wirklich/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/mit-diesen-leistungen-schuetzt-die-wohngebaeudeversicherung-dein-haus-wirklich/</guid>
-      <pubDate>Sat, 28 Nov 2026 12:01:21 GMT</pubDate>
-    </item>
-    <item>
-      <title>Zahnersatz wird 2027 teurer: Mit diesen neun Tipps sparst Du</title>
-      <link>https://www.finanztip.de/daily/web/zahnersatz-wird-2027-teurer-mit-diesen-neun-tipps-sparst-du/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/zahnersatz-wird-2027-teurer-mit-diesen-neun-tipps-sparst-du/</guid>
       <pubDate>Sat, 28 Nov 2026 12:01:21 GMT</pubDate>
     </item>
   </channel>
