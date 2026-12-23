@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:06:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:05:49 GMT</lastBuildDate>
+    <item>
+      <title>Geld knapp? Streich nicht als Erstes Deine BU</title>
+      <link>https://www.finanztip.de/daily/web/geld-knapp-streich-nicht-als-erstes-deine-bu/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/geld-knapp-streich-nicht-als-erstes-deine-bu/</guid>
+      <pubDate>Wed, 23 Dec 2026 06:05:49 GMT</pubDate>
+    </item>
     <item>
       <title>Fast 3.000 Euro mehr für Gas und Strom: Finanztip warnt vor Energieanbieter-Schreiben</title>
       <link>https://www.finanztip.de/daily/web/fast-3000-euro-mehr-fuer-gas-und-strom-finanztip-warnt-vor-energieanbieter-schreiben/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/neuer-ishares-welt-etf-8000-aktien-fuer-007-im-jahr-lohnt-er-sich/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/neuer-ishares-welt-etf-8000-aktien-fuer-007-im-jahr-lohnt-er-sich/</guid>
       <pubDate>Wed, 02 Dec 2026 06:05:42 GMT</pubDate>
-    </item>
-    <item>
-      <title>Steuerendspurt 2026 – mit diesen 6 Hebeln kannst Du Steuern sparen</title>
-      <link>https://www.finanztip.de/daily/web/steuerendspurt-2026-mit-diesen-6-hebeln-kannst-du-steuern-sparen/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/steuerendspurt-2026-mit-diesen-6-hebeln-kannst-du-steuern-sparen/</guid>
-      <pubDate>Tue, 01 Dec 2026 16:30:42 GMT</pubDate>
     </item>
   </channel>
 </rss>
