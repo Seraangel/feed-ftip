@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:05:49 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:25:50 GMT</lastBuildDate>
+    <item>
+      <title>Die EZB erhöht die Zinsen: Was bedeutet das für Dein Geld?</title>
+      <link>https://www.finanztip.de/daily/web/die-ezb-erhoeht-die-zinsen-was-bedeutet-das-fuer-dein-geld/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/die-ezb-erhoeht-die-zinsen-was-bedeutet-das-fuer-dein-geld/</guid>
+      <pubDate>Wed, 23 Dec 2026 08:25:50 GMT</pubDate>
+    </item>
     <item>
       <title>Geld knapp? Streich nicht als Erstes Deine BU</title>
       <link>https://www.finanztip.de/daily/web/geld-knapp-streich-nicht-als-erstes-deine-bu/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/zahlst-du-zu-viel-fuer-dein-internet/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/zahlst-du-zu-viel-fuer-dein-internet/</guid>
       <pubDate>Wed, 02 Dec 2026 07:05:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>Neuer iShares-Welt-ETF: 8.000 Aktien für 0,07 % im Jahr – lohnt er sich?</title>
-      <link>https://www.finanztip.de/daily/web/neuer-ishares-welt-etf-8000-aktien-fuer-007-im-jahr-lohnt-er-sich/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/neuer-ishares-welt-etf-8000-aktien-fuer-007-im-jahr-lohnt-er-sich/</guid>
-      <pubDate>Wed, 02 Dec 2026 06:05:42 GMT</pubDate>
     </item>
   </channel>
 </rss>
