@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:25:50 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:05:54 GMT</lastBuildDate>
+    <item>
+      <title>Diese 5 Geldthemen bleiben 2027 für Dich wichtig</title>
+      <link>https://www.finanztip.de/daily/diese-5-geldthemen-bleiben-2027-fuer-dich-wichtig/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/diese-5-geldthemen-bleiben-2027-fuer-dich-wichtig/</guid>
+      <pubDate>Wed, 23 Dec 2026 09:05:54 GMT</pubDate>
+    </item>
     <item>
       <title>Die EZB erhöht die Zinsen: Was bedeutet das für Dein Geld?</title>
       <link>https://www.finanztip.de/daily/web/die-ezb-erhoeht-die-zinsen-was-bedeutet-das-fuer-dein-geld/</link>
@@ -599,12 +605,6 @@
       <title>Nachhaltige ETFs: Was Bezeichnungen wie ESG oder SRI wirklich aussagen</title>
       <link>https://www.finanztip.de/daily/web/nachhaltige-etfs-was-bezeichnungen-wie-esg-oder-sri-wirklich-aussagen/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/nachhaltige-etfs-was-bezeichnungen-wie-esg-oder-sri-wirklich-aussagen/</guid>
-      <pubDate>Wed, 02 Dec 2026 07:05:45 GMT</pubDate>
-    </item>
-    <item>
-      <title>Zahlst du zu viel für Dein Internet?</title>
-      <link>https://www.finanztip.de/daily/web/zahlst-du-zu-viel-fuer-dein-internet/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/zahlst-du-zu-viel-fuer-dein-internet/</guid>
       <pubDate>Wed, 02 Dec 2026 07:05:45 GMT</pubDate>
     </item>
   </channel>
