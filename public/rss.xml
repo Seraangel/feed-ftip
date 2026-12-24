@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:05:52 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:05:51 GMT</lastBuildDate>
+    <item>
+      <title>Roaming im Urlaub: So viel Datenvolumen hast Du wirklich</title>
+      <link>https://www.finanztip.de/daily/web/roaming-im-urlaub-so-viel-datenvolumen-hast-du-wirklich/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/web/roaming-im-urlaub-so-viel-datenvolumen-hast-du-wirklich/</guid>
+      <pubDate>Thu, 24 Dec 2026 12:05:51 GMT</pubDate>
+    </item>
     <item>
       <title>Ehevertrag: Sinnvoll, wenn Du ein Haus erben wirst?</title>
       <link>https://www.finanztip.de/daily/web/ehevertrag-sinnvoll-wenn-du-ein-haus-erben-wirst/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/web/trade-republic-lockt-mit-5-zinsen-aufs-tagesgeld-lohnt-sich-das/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/trade-republic-lockt-mit-5-zinsen-aufs-tagesgeld-lohnt-sich-das/</guid>
       <pubDate>Wed, 02 Dec 2026 12:05:40 GMT</pubDate>
-    </item>
-    <item>
-      <title>Black Friday verpasst? Gute Preise gibt’s das ganze Jahr</title>
-      <link>https://www.finanztip.de/daily/web/black-friday-verpasst-gute-preise-gibts-das-ganze-jahr/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/black-friday-verpasst-gute-preise-gibts-das-ganze-jahr/</guid>
-      <pubDate>Wed, 02 Dec 2026 09:55:51 GMT</pubDate>
     </item>
   </channel>
 </rss>
