@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:06:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:06:07 GMT</lastBuildDate>
+    <item>
+      <title>Ärger mit Strom und Gas: So helfen wir Dir weiter</title>
+      <link>https://www.finanztip.de/daily/aerger-mit-strom-und-gas-so-helfen-wir-dir-weiter/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/aerger-mit-strom-und-gas-so-helfen-wir-dir-weiter/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:06:07 GMT</pubDate>
+    </item>
     <item>
       <title>Daran scheitert Dein Antrag auf BU-Rente</title>
       <link>https://www.finanztip.de/daily/web/daran-scheitert-dein-antrag-auf-bu-rente/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/online-weihnachtsshopping-worauf-du-achten-solltest/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/online-weihnachtsshopping-worauf-du-achten-solltest/</guid>
       <pubDate>Wed, 02 Dec 2026 16:13:41 GMT</pubDate>
-    </item>
-    <item>
-      <title>„Ich bin kein Roboter“: Wann Du besser abbrechen solltest</title>
-      <link>https://www.finanztip.de/daily/web/ich-bin-kein-roboter-wann-du-besser-abbrechen-solltest/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/ich-bin-kein-roboter-wann-du-besser-abbrechen-solltest/</guid>
-      <pubDate>Wed, 02 Dec 2026 12:35:59 GMT</pubDate>
     </item>
   </channel>
 </rss>
