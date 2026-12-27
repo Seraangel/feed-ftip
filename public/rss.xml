@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:06:07 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:06:07 GMT</lastBuildDate>
+    <item>
+      <title>Neu: Der Finanztip Woman Podcast</title>
+      <link>https://www.finanztip.de/daily/neu-der-finanztip-woman-podcast/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/neu-der-finanztip-woman-podcast/</guid>
+      <pubDate>Sun, 27 Dec 2026 14:06:07 GMT</pubDate>
+    </item>
     <item>
       <title>Ärger mit Strom und Gas: So helfen wir Dir weiter</title>
       <link>https://www.finanztip.de/daily/aerger-mit-strom-und-gas-so-helfen-wir-dir-weiter/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/av-depot-bei-einer-versicherung-was-du-dazu-wissen-solltest/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/av-depot-bei-einer-versicherung-was-du-dazu-wissen-solltest/</guid>
       <pubDate>Wed, 02 Dec 2026 16:26:27 GMT</pubDate>
-    </item>
-    <item>
-      <title>Advent, Advent – Dein Geldmoment: 8 Tipps fürs Weihnachtsshopping</title>
-      <link>https://www.finanztip.de/daily/online-weihnachtsshopping-worauf-du-achten-solltest/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/online-weihnachtsshopping-worauf-du-achten-solltest/</guid>
-      <pubDate>Wed, 02 Dec 2026 16:13:41 GMT</pubDate>
     </item>
   </channel>
 </rss>
