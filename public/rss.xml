@@ -6,7 +6,19 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:41:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:46:07 GMT</lastBuildDate>
+    <item>
+      <title>4 Gründe, warum ETFs die genialste Geldanlage sind</title>
+      <link>https://www.finanztip.de/daily/4-gruende-warum-etfs-die-genialste-geldanlage-sind/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/4-gruende-warum-etfs-die-genialste-geldanlage-sind/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:46:07 GMT</pubDate>
+    </item>
+    <item>
+      <title>In 6 Schritten zum finanziellen Masterplan</title>
+      <link>https://www.finanztip.de/daily/6-schritte-zum-finanziellen-masterplan/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/6-schritte-zum-finanziellen-masterplan/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:46:07 GMT</pubDate>
+    </item>
     <item>
       <title>Ready fürs AV-Depot? So steigst Du ein</title>
       <link>https://www.finanztip.de/daily/ready-fuers-av-depot-so-steigst-du-ein/</link>
@@ -594,18 +606,6 @@
       <link>https://www.finanztip.de/daily/web/datenleck-bei-verivox-was-du-jetzt-tun-kannst/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/datenleck-bei-verivox-was-du-jetzt-tun-kannst/</guid>
       <pubDate>Thu, 03 Dec 2026 10:30:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>Kfz-Versicherung: Auf einmal zahlen spart im Schnitt 9 % Kosten</title>
-      <link>https://www.finanztip.de/daily/web/kfz-versicherung-auf-einmal-zahlen-spart-im-schnitt-9-kosten/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/kfz-versicherung-auf-einmal-zahlen-spart-im-schnitt-9-kosten/</guid>
-      <pubDate>Thu, 03 Dec 2026 06:05:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>Wärmepumpenförderung 2027: Bei diesen Geräten soll der Zuschuss sinken</title>
-      <link>https://www.finanztip.de/daily/web/waermepumpenfoerderung-2027-bei-diesen-geraeten-soll-der-zuschuss-sinken/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/waermepumpenfoerderung-2027-bei-diesen-geraeten-soll-der-zuschuss-sinken/</guid>
-      <pubDate>Thu, 03 Dec 2026 05:05:49 GMT</pubDate>
     </item>
   </channel>
 </rss>
