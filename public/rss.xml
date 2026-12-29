@@ -6,7 +6,19 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Sun, 27 Dec 2026 14:06:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:41:11 GMT</lastBuildDate>
+    <item>
+      <title>Ready fürs AV-Depot? So steigst Du ein</title>
+      <link>https://www.finanztip.de/daily/ready-fuers-av-depot-so-steigst-du-ein/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/ready-fuers-av-depot-so-steigst-du-ein/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:41:11 GMT</pubDate>
+    </item>
+    <item>
+      <title>Zuschuss vom Chef fürs AV-Depot? So geht´s</title>
+      <link>https://www.finanztip.de/daily/zuschuss-vom-arbeitgeber-fuers-av-depot-so-gehts/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/zuschuss-vom-arbeitgeber-fuers-av-depot-so-gehts/</guid>
+      <pubDate>Tue, 29 Dec 2026 09:41:11 GMT</pubDate>
+    </item>
     <item>
       <title>Neu: Der Finanztip Woman Podcast</title>
       <link>https://www.finanztip.de/daily/neu-der-finanztip-woman-podcast/</link>
@@ -594,18 +606,6 @@
       <link>https://www.finanztip.de/daily/web/waermepumpenfoerderung-2027-bei-diesen-geraeten-soll-der-zuschuss-sinken/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/waermepumpenfoerderung-2027-bei-diesen-geraeten-soll-der-zuschuss-sinken/</guid>
       <pubDate>Thu, 03 Dec 2026 05:05:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anleger-Legende gestorben: Diese 5 Tipps bleiben</title>
-      <link>https://www.finanztip.de/daily/warren-buffetts-5-tipps-fuer-deine-geldanlage/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/warren-buffetts-5-tipps-fuer-deine-geldanlage/</guid>
-      <pubDate>Wed, 02 Dec 2026 16:32:07 GMT</pubDate>
-    </item>
-    <item>
-      <title>AV-Depot bei einer Versicherung? Was Du dazu wissen solltest</title>
-      <link>https://www.finanztip.de/daily/av-depot-bei-einer-versicherung-was-du-dazu-wissen-solltest/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/av-depot-bei-einer-versicherung-was-du-dazu-wissen-solltest/</guid>
-      <pubDate>Wed, 02 Dec 2026 16:26:27 GMT</pubDate>
     </item>
   </channel>
 </rss>
