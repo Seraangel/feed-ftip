@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:46:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:36:08 GMT</lastBuildDate>
+    <item>
+      <title>Das neue Altersvorsorgedepot: Staatliche Förderung für Deinen ETF</title>
+      <link>https://www.finanztip.de/daily/das-neue-altersvorsorgedepot-staatliche-foerderung-fuer-deinen-etf/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/das-neue-altersvorsorgedepot-staatliche-foerderung-fuer-deinen-etf/</guid>
+      <pubDate>Tue, 29 Dec 2026 10:36:08 GMT</pubDate>
+    </item>
     <item>
       <title>4 Gründe, warum ETFs die genialste Geldanlage sind</title>
       <link>https://www.finanztip.de/daily/4-gruende-warum-etfs-die-genialste-geldanlage-sind/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/vodafone-preiserhoehung-gericht-kippt-preiserhoehung/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/vodafone-preiserhoehung-gericht-kippt-preiserhoehung/</guid>
       <pubDate>Thu, 03 Dec 2026 17:05:50 GMT</pubDate>
-    </item>
-    <item>
-      <title>Datenleck bei Verivox: was Du jetzt tun kannst</title>
-      <link>https://www.finanztip.de/daily/web/datenleck-bei-verivox-was-du-jetzt-tun-kannst/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/datenleck-bei-verivox-was-du-jetzt-tun-kannst/</guid>
-      <pubDate>Thu, 03 Dec 2026 10:30:47 GMT</pubDate>
     </item>
   </channel>
 </rss>
