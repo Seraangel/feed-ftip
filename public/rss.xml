@@ -6,7 +6,19 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:26:28 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:05:41 GMT</lastBuildDate>
+    <item>
+      <title>Das ändert sich bei Steuern, Sozialabgaben, Gesundheit und Familie</title>
+      <link>https://www.finanztip.de/daily/das-aendert-sich-bei-steuern-sozialabgaben-gesundheit-und-familie/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/das-aendert-sich-bei-steuern-sozialabgaben-gesundheit-und-familie/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:05:41 GMT</pubDate>
+    </item>
+    <item>
+      <title>Diese neuen Regeln gelten für Haus, Energie, Auto und Alltag</title>
+      <link>https://www.finanztip.de/daily/diese-neuen-regeln-gelten-fuer-haus-energie-auto-und-alltag/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/diese-neuen-regeln-gelten-fuer-haus-energie-auto-und-alltag/</guid>
+      <pubDate>Wed, 30 Dec 2026 09:05:41 GMT</pubDate>
+    </item>
     <item>
       <title>Bank-Ausfall: Ayvens offline – was jetzt?</title>
       <link>https://www.finanztip.de/daily/bank-ausfall-ayvens-offline-was-jetzt/</link>
@@ -594,18 +606,6 @@
       <link>https://www.finanztip.de/daily/web/ishares-welt-etf-8000-aktien-fuer-007-aber-guenstig-allein-reicht-nicht/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/web/ishares-welt-etf-8000-aktien-fuer-007-aber-guenstig-allein-reicht-nicht/</guid>
       <pubDate>Fri, 04 Dec 2026 07:35:56 GMT</pubDate>
-    </item>
-    <item>
-      <title>Trade Republic lockt: 5 % Zinsen aufs Tagesgeld - Lohnt sich das?</title>
-      <link>https://www.finanztip.de/daily/web/trade-republic-lockt-5-zinsen-aufs-tagesgeld-lohnt-sich-das/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/trade-republic-lockt-5-zinsen-aufs-tagesgeld-lohnt-sich-das/</guid>
-      <pubDate>Fri, 04 Dec 2026 07:25:49 GMT</pubDate>
-    </item>
-    <item>
-      <title>Wann Eltern für vermögende Kinder keinen Unterhalt zahlen müssen</title>
-      <link>https://www.finanztip.de/daily/web/wann-eltern-fuer-vermoegende-kinder-keinen-unterhalt-zahlen-muessen/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/wann-eltern-fuer-vermoegende-kinder-keinen-unterhalt-zahlen-muessen/</guid>
-      <pubDate>Fri, 04 Dec 2026 07:05:49 GMT</pubDate>
     </item>
   </channel>
 </rss>
