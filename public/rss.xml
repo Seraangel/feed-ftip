@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:05:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:05:16 GMT</lastBuildDate>
+    <item>
+      <title>Die besten AV-Depots 2027: Welche Anbieter wir Dir empfehlen</title>
+      <link>https://www.finanztip.de/daily/die-besten-av-depots-2027-welche-anbieter-wir-dir-empfehlen/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/die-besten-av-depots-2027-welche-anbieter-wir-dir-empfehlen/</guid>
+      <pubDate>Fri, 01 Jan 2027 13:05:16 GMT</pubDate>
+    </item>
     <item>
       <title>Für Unterstützer: Eure Fragen rund ums AV-Depot</title>
       <link>https://www.finanztip.de/daily/fuer-unterstuetzer-eure-fragen-rund-ums-av-depot/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/solltest-du-dich-2027-privat-krankenversichern/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/solltest-du-dich-2027-privat-krankenversichern/</guid>
       <pubDate>Fri, 04 Dec 2026 08:15:47 GMT</pubDate>
-    </item>
-    <item>
-      <title>Für Unterstützer: Mehr rausholen aus der Rente vor dem Ruhestand</title>
-      <link>https://www.finanztip.de/daily/fuer-unterstuetzer-mehr-rausholen-aus-der-rente-vor-dem-ruhestand/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/fuer-unterstuetzer-mehr-rausholen-aus-der-rente-vor-dem-ruhestand/</guid>
-      <pubDate>Fri, 04 Dec 2026 07:55:51 GMT</pubDate>
     </item>
   </channel>
 </rss>
