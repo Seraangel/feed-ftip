@@ -6,7 +6,13 @@
     <atom:link href="https://seraangel.github.io/feed-ftip/rss.xml" rel="self" type="application/rss+xml" />
     <description>Aktuelle Daily-Artikel von Finanztip.</description>
     <language>de-DE</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:05:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:05:15 GMT</lastBuildDate>
+    <item>
+      <title>Für Unterstützer: Eure Fragen rund ums AV-Depot</title>
+      <link>https://www.finanztip.de/daily/fuer-unterstuetzer-eure-fragen-rund-ums-av-depot/</link>
+      <guid isPermaLink="true">https://www.finanztip.de/daily/fuer-unterstuetzer-eure-fragen-rund-ums-av-depot/</guid>
+      <pubDate>Fri, 01 Jan 2027 05:05:15 GMT</pubDate>
+    </item>
     <item>
       <title>Das ändert sich bei Steuern, Sozialabgaben, Gesundheit und Familie</title>
       <link>https://www.finanztip.de/daily/das-aendert-sich-bei-steuern-sozialabgaben-gesundheit-und-familie/</link>
@@ -600,12 +606,6 @@
       <link>https://www.finanztip.de/daily/fuer-unterstuetzer-mehr-rausholen-aus-der-rente-vor-dem-ruhestand/</link>
       <guid isPermaLink="true">https://www.finanztip.de/daily/fuer-unterstuetzer-mehr-rausholen-aus-der-rente-vor-dem-ruhestand/</guid>
       <pubDate>Fri, 04 Dec 2026 07:55:51 GMT</pubDate>
-    </item>
-    <item>
-      <title>iShares-Welt-ETF: 8.000 Aktien für 0,07% - aber günstig allein reicht nicht</title>
-      <link>https://www.finanztip.de/daily/web/ishares-welt-etf-8000-aktien-fuer-007-aber-guenstig-allein-reicht-nicht/</link>
-      <guid isPermaLink="true">https://www.finanztip.de/daily/web/ishares-welt-etf-8000-aktien-fuer-007-aber-guenstig-allein-reicht-nicht/</guid>
-      <pubDate>Fri, 04 Dec 2026 07:35:56 GMT</pubDate>
     </item>
   </channel>
 </rss>
